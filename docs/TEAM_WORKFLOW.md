@@ -35,17 +35,38 @@ Backlog, Ready, In progress, In review, Blocked, Done.
 ## Rules
 
 1. Every piece of work has an issue before a branch exists.
-2. Branch names: `feat/...`, `fix/...`, `docs/...`, `content/...`.
+2. Branch names: `feature/...`, `fix/...`, `docs/...`, `content/...`, `chore/...`, `architecture/...`. Never use personal or tool names in branch names.
 3. The author does not merge their own PR. The other person reviews.
 4. Never state conference facts that the Chair has not confirmed. Use "To be announced".
 5. Do not change Vercel or cPanel settings without agreement from both of us.
 6. Each merged PR gets a dev log entry: changes, files, decisions, tests and results, outstanding items. See the existing entries for the format.
+
+## Environments and release flow
+
+| Environment | Branch | Link | Who looks at it |
+|---|---|---|---|
+| Preview (per PR) | any `feature/`, `fix/`, `docs/` branch | Vercel posts a link on each PR | Thoriq and Ferel, while reviewing |
+| Staging | `staging` | https://icts-2027-staging.vercel.app | General Chair, before approval |
+| Production | `main` | https://icts-2027-preview.vercel.app (Vercel, interim); later cPanel `elib.its.ac.id/conf/icts/` | Participants and the public |
+
+```
+feature/... --PR, reviewed by the other person--> staging --Chair approves, release PR--> main
+```
+
+1. Branch from `staging` for new work. Open the PR into `staging`.
+2. The other person reviews and merges into `staging`. The staging link updates by itself.
+3. Send the Chair the staging link and list what changed (use the dev log entry).
+4. After the Chair approves, open a release PR from `staging` into `main`, titled `release: <date> <summary>`. Merging it updates production.
+5. Urgent fix on production: branch `fix/...` from `main`, PR into `main`, then merge `main` back into `staging` so the two stay in step.
+
+Both links are public (Vercel Authentication is off). Never put unconfirmed conference facts on either one.
 
 ## One-time setup the repository owner does in the GitHub web UI
 
 Creating a Projects board needs the GitHub GraphQL API, which automated sessions here cannot use, so the board is created by hand:
 
 1. Profile or repo, Projects, New project, template Board. Name it "ICTS 2027 Website".
+   Branch rules (Settings, Rules, Rulesets, New branch ruleset) for `main` and `staging`: require a pull request with 1 approval, require status checks, block force pushes and deletion.
 2. Rename the Status options to: Backlog, Ready, In progress, In review, Blocked, Done.
 3. Add the fields Owner (Thoriq, Ferel) and Phase (1 to 3), optional.
 4. In the project, Workflows, turn on "Auto-add to project" for this repository, and "Item closed" to set Done.

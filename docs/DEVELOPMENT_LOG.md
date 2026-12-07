@@ -2,6 +2,18 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-08, Staging environment, Thoriq
+
+**Changes**
+- New long-lived branch `staging`, created from `main`. Vercel domain https://icts-2027-staging.vercel.app is linked to it, so every merge into `staging` updates that link.
+- `docs/TEAM_WORKFLOW.md`: added "Environments and release flow" (feature to staging to main, Chair approves on staging, release PR to main, hotfix path) and the branch naming rule (`feature/`, `fix/`, `docs/`, `content/`, `chore/`, `architecture/`).
+
+**Decisions**
+- Branch-per-environment chosen over a single branch with approval gates, because GitHub required-reviewer gates are not available for private repositories on Free, Pro or Team plans (GitHub docs, "Deployments and environments").
+
+**Outstanding**
+- Thoriq to add branch rulesets for `main` and `staging` in the GitHub UI.
+
 ### 2026-12-08, Align names to ICTS 2027, Thoriq
 
 **Changes**
