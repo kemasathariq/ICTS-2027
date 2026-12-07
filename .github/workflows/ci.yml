@@ -28,7 +28,7 @@ jobs:
       run:
         working-directory: .
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Fail if environment or secret files are tracked
         run: |
           if git ls-files | grep -E '(^|/)\.env(\..+)?$' | grep -v '\.env\.example$'; then
@@ -51,7 +51,7 @@ jobs:
       matrix:
         php: ['8.0', '8.2']
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
@@ -83,7 +83,7 @@ jobs:
     # Non-blocking until the existing baseline is fixed (4 files fail as of 2026-12-07).
     # The job stays green and reports problems as a warning annotation plus job summary.
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
@@ -105,7 +105,7 @@ jobs:
     # Non-blocking for now: the Laravel 9 lock file has 86 known advisories (2026-12-07).
     # Make blocking after the framework upgrade by removing the report-only wrapper.
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
