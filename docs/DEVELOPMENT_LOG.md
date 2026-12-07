@@ -98,3 +98,19 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 - Full committee data (pending, see `CONTENT_INVENTORY.md`).
 - Team decision on Vercel account, repository rename, branch protection.
 - Commit and push of this documentation, after the team approves.
+
+## 2026-12-07: Collaboration tooling
+
+**Changes**
+- Created labels (area, blocked, owner, phase, needs-chair-approval) and issues #6 to #16 for every open task, assigned to Thoriq. Ferel's issues get the `owner/ferel` label and assignee once the GitHub username is known (#9).
+- Added `docs/TEAM_WORKFLOW.md` (how board, issues, PRs and this log fit together) and linked it from `README.md` and `docs/GITHUB_SETUP.md`.
+
+**Decisions**
+- None needed from the Chair.
+
+**Outstanding**
+- The Projects board must be created in the GitHub web UI by the repository owner. Steps are in `docs/TEAM_WORKFLOW.md`, because Projects needs the GraphQL API, which was not available to the automated session.
+
+**Update, same day:** Ferel's GitHub username (`ibrahimferel`) received. Added to `.github/CODEOWNERS`. Still manual: invite Ferel as collaborator with Write access (`docs/GITHUB_SETUP.md` section 3), since a CODEOWNERS entry only works for users with write access.
+
+**Update, same day:** repository renamed to `ICTS-2027`. Updated the security advisory link in `.github/ISSUE_TEMPLATE/config.yml` and `docs/GITHUB_SETUP.md` section 7. The Vercel project is now named `icts-2027-preview`. Other naming fixes are on branch `chore/align-icts-2027-naming`.
