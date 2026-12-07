@@ -69,3 +69,5 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 - The Projects board must be created in the GitHub web UI by the repository owner. Steps are in `docs/TEAM_WORKFLOW.md`, because Projects needs the GraphQL API, which was not available to the automated session.
 
 **Update, same day:** Ferel's GitHub username (`ibrahimferel`) received. Added to `.github/CODEOWNERS`. Still manual: invite Ferel as collaborator with Write access (`docs/GITHUB_SETUP.md` section 3), since a CODEOWNERS entry only works for users with write access.
+
+**Update, same day:** repository renamed to `ICTS-2027`. Updated the security advisory link in `.github/ISSUE_TEMPLATE/config.yml` and `docs/GITHUB_SETUP.md` section 7. Remaining 2026 references: the Vercel project name `icts-2026-preview`, and `docs/CONTENT_INVENTORY.md` source row S1, which cites the repo as it was named when read. Page content still says ICTS 2023 and is updated under the content issue, after the Chair answers.

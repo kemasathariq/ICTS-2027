@@ -50,4 +50,4 @@ Import the repo in Vercel, set Root Directory to `public_html/conf/icts`, add en
 
 ## 7. Repository name
 
-The repository is called `ICTS-2026` but the event is ICTS 2027. Renaming (for example to `icts-website`) is possible; GitHub redirects the old URL. Decide before connecting Vercel and cPanel, because both store the repo URL.
+The repository was renamed from `ICTS-2026` to `ICTS-2027` on 2026-12-07 to match the event. GitHub redirects the old URL, but Vercel and cPanel store the repo URL, so check both after the rename. The Vercel project is still called `icts-2026-preview`.
