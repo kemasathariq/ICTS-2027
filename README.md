@@ -8,8 +8,9 @@ Official website of the **International Conference on Information and Communicat
 
 | Environment | Branch | Link | For |
 |---|---|---|---|
+| PR preview | any work branch | Vercel posts a link on each PR (changes every time) | Thoriq and Ferel, while reviewing |
 | Staging | `staging` | https://icts-2027-staging.vercel.app | General Chair review before release |
-| Production (interim) | `main` | https://icts-2027-preview.vercel.app | Public, until cPanel is back |
+| Production (interim) | `main` | https://icts-2027.vercel.app | Public, until cPanel is back |
 | Production (final) | `main` | `elib.its.ac.id/conf/icts/` (cPanel, currently down) | Public |
 
 Flow: `feature/...` → PR into `staging` → Chair approves on the staging link → release PR `staging` → `main`. Details in [TEAM_WORKFLOW.md](docs/03-engineering/TEAM_WORKFLOW.md).

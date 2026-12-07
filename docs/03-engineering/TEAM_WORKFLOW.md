@@ -47,7 +47,7 @@ Backlog, Ready, In progress, In review, Blocked, Done.
 |---|---|---|---|
 | Preview (per PR) | any `feature/`, `fix/`, `docs/` branch | Vercel posts a link on each PR | Thoriq and Ferel, while reviewing |
 | Staging | `staging` | https://icts-2027-staging.vercel.app | General Chair, before approval |
-| Production | `main` | https://icts-2027-preview.vercel.app (Vercel, interim); later cPanel `elib.its.ac.id/conf/icts/` | Participants and the public |
+| Production | `main` | https://icts-2027.vercel.app (Vercel, interim); later cPanel `elib.its.ac.id/conf/icts/` | Participants and the public |
 
 ```
 feature/... --PR, reviewed by the other person--> staging --Chair approves, release PR--> main

@@ -10,6 +10,8 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 - New `docs/05-decisions/README.md`: RFC and ADR types, template, index.
 - New `docs/playbooks/README.md`: index of the 6 role playbooks, which are drafted but not yet added (waiting for review).
 - CONTRIBUTING.md aligned with the staging flow and branch names.
+- Vercel: project renamed to `icts-2027`. Production domain https://icts-2027.vercel.app follows `main`; https://icts-2027-staging.vercel.app follows `staging`; the old https://icts-2027-preview.vercel.app now redirects to production. README, TEAM_WORKFLOW and DEPLOYMENT name the three link types: PR preview, staging, production.
+- Branch rules: rulesets and branch protection return "Upgrade to GitHub Pro or make this repository public" on this private repo, so they are documented as team agreements.
 - All links between docs updated. Older log entries keep the paths that were true at the time.
 
 **Tests**
