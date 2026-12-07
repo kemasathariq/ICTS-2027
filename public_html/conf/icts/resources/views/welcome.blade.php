@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-  <title>ICTS 2023</title>
+  <title>ICTS 2027</title>
   <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSRWN3075V"></script>
     <script>
@@ -43,7 +43,7 @@
                 <div class="flex items-center justify-between">
                     <div class="ml-10 py-3 lg:py-0 lg:mx-0">
                         <a href="./">
-                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-header.png" alt="ICTS 2023 Logo" />
+                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-icts-2027.png" alt="ICTS 2027 logo" />
                         </a>
                     </div>
                 </div>
@@ -82,19 +82,20 @@
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <img
-                class="invisible top-96 lg:-top-10 lg:visible lg:absolute lg:right-0"
-                src="./assets/img/home-hero.png"
-                alt="icts"
-            />
             <div class="absolute px-10 lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
                     <p class="font-space text-9xl lg:text-9xl font-bold">
                         CALL FOR PAPERS —
                     </p>
                     <p class="text-secondary font-medium text-5xl sm:text-4xl lg:text-3xl">
-                        14th International Conference on Information, Communication Technology
-                        and System (ICTS)
+                        International Conference on Information and Communication Technology
+                        and Systems (ICTS) 2027
+                    </p>
+                    <p class="font-medium text-3xl sm:text-2xl lg:text-xl">
+                        29&ndash;30 September 2027 &middot; Lombok, Indonesia
+                    </p>
+                    <p class="italic text-3xl sm:text-2xl lg:text-xl">
+                        &ldquo;Empowering the Future through Intelligent and Connected Technologies&rdquo;
                     </p>
                 </div>
                 <a href="#what-is">
@@ -123,20 +124,10 @@
             </div>
             <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
                 <p class="my-6">
-                    <span class="lg:font-bold">The 14th International Conference on Information and Communication Technology and System (ICTS 2023) </span>is a technical co-sponsored IEEE conference organized by the Department of Informatics, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia. This event is an international forum for computer science, information and communication technology communities to discuss and exchange information and knowledge in their areas of interest. It aims to promote activities in research, development, and application of computer science, information and communication technology. As in our previous events, the accepted publications will be considered to be published in IEEE Xplore and SCOPUS.
+                    <span class="lg:font-bold">The International Conference on Information and Communication Technology and Systems (ICTS) 2027</span> will be held on 29&ndash;30 September 2027 in Lombok, Indonesia, under the theme &ldquo;Empowering the Future through Intelligent and Connected Technologies&rdquo;. ICTS is an international forum for computer science, information and communication technology communities to discuss and exchange information and knowledge in their areas of interest. It aims to promote activities in research, development, and application of computer science, information and communication technology. ICTS has been organized by the Department of Informatics, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia. Previous editions were technically co-sponsored by IEEE, with proceedings published in IEEE Xplore and indexed in Scopus.
                 </p>
             </div>
-            <div class="ml-24 text-4xl lg:text-xl lg:flex lg:flex-row lg:space-x-6 my-6 items-center lg:-mx-4 ">
-                <p class="">
-                    This event is also co-located with CyberDas 2023.
-                </p>
-                <br></br>
-                <a href="https://elib.its.ac.id/conf/cyberdas/" target="_blank">
-                    <button class="bg-secondary py-3 px-9 text-primary rounded-lg font-bold text-4xl sm:text-3xl lg:text-xl hover:scale-105 transition-all duration-300">
-                        What is CyberDas 2023?
-                    </button>
-                </a>
-            </div>
+
         </div>
 
         <img
@@ -162,7 +153,13 @@
                 </p>
             </div>
             <div class="mx-24 text-4xl lg:text-xl lg:-mx-4">
-                <img src="./assets/img/timeline.svg" class="max-h-44 my-8 hover:scale-105 transition-all duration-300" alt="" />
+                <ul class="my-8 space-y-3">
+                    <li><span class="font-bold">Paper submission deadline:</span> To be announced</li>
+                    <li><span class="font-bold">Notification of acceptance:</span> To be announced</li>
+                    <li><span class="font-bold">Camera-ready submission:</span> To be announced</li>
+                    <li><span class="font-bold">Conference:</span> <span class="text-secondary font-bold">29&ndash;30 September 2027</span>, Lombok, Indonesia</li>
+                </ul>
+                <p class="my-5 italic">Important dates will be published here once confirmed by the organizing committee.</p>
                 <p class="my-5">
                     The conference scope, but not limited to, is as follows:
                 </p>
@@ -223,53 +220,10 @@
                     Keynote <span class="text-secondary text-7xl">SPEAKERS</span>
                 </p>
             </div>
-            <div class="text-sm mx-24 lg:text-xl lg:-mx-4">
-                <div class="my-16 space-y-16 lg:space-x-20 lg:space-y-0 lg:ml-6 lg:my-8 lg:flex lg:flex-row">
-                    <div class="text-center font-space text-4xl">
-                        <img class="h-96 mx-auto lg:w-180 lg:h-44 hover:scale-105 transition-all duration-300" src="./assets/img/speaker1.svg" alt="" />
-                        <br />
-                        <p class="font-bold lg:text-xl">
-                            Prof. Omer F. Rana
-                        </p>
-                        <p class="lg:text-xl">
-                            Cardiff University, UK
-                        </p>
-                        <p class="lg:text-xl">
-                            Security and Data Privacy Challenges</br> for the Edge-Cloud Continuum
-                        </p>
-                    </div>
-                    <div class="text-center font-space text-4xl">
-                        <img class="h-96 mx-auto lg:w-180 lg:h-44  hover:scale-105 transition-all duration-300" src="./assets/img/speaker2.svg" alt="" />
-                        <br />
-                        <p class="font-bold lg:text-xl">
-                            Prof. Tohari Ahmad
-                        </p>
-                        <p class="lg:text-xl">
-                            ITS, Indonesia
-                        </p>
-                        <p class="lg:text-xl">
-                            Cyber Security - TBD
-                        </p>
-                    </div>
-                    <div class="text-center font-space text-4xl">
-                        <img class="h-96 mx-auto lg:w-180 lg:h-44 hover:scale-105 transition-all duration-300" src="./assets/img/speaker3.svg" alt="" />
-                        <br />
-                        <p class="font-bold lg:text-xl">
-                            Prof. Youki Kadobayashi
-                        </p>
-                        <p class="lg:text-xl">
-                            Nara Institute of Science <br>and Technology, Japan
-                        </p>
-                        <p class="lg:text-xl">
-                            AI and Cybersecurity: Gaps, Dead Ends, </br>and Opportunities
-
-                        </p>
-                    </div>
-                </div>
-                <p class="my-5 text-4xl text-center font-bold mx-auto lg:text-xl lg:mx-0 lg:text-left">
-                    Supported by:
+            <div class="text-4xl mx-24 lg:text-xl lg:-mx-4">
+                <p class="my-6">
+                    Keynote speakers for ICTS 2027 will be announced soon.
                 </p>
-                <img class="my-8 h-60 mx-auto lg:ml-2 lg:w-72 lg:h-[120px] hover:scale-105 transition-all duration-300" src="./assets/img/supported.svg" alt="" />
             </div>
         </div>
 
@@ -291,12 +245,10 @@
             </div>
             <div class="mx-24 text-4xl lg:text-xl lg:-mx-4">
                 <p class="my-6">
-                    <span class="font-bold">ICTS 2023 will be held both offline </span>at the Informatics Department building, Institut Teknologi Sepuluh Nopember, Sukolilo campus, Surabaya, Indonesia <span class="font-bold">and online via Zoom meeting.</span>
+                    <span class="font-bold">ICTS 2027 will be held in Lombok, Indonesia.</span> The venue and attendance format will be announced soon.
                 </p>
             </div>
-            <div class="my-8 mx-24 text-4xl lg:text-xl lg:-mx-4">
-                <iframe class="rounded-xl max-w-[967px] max-h-[553px] hover:scale-105 transition-all duration-300" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.641864209063!2d112.79523301165531!3d-7.2815272092560335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fbf7e10deaff%3A0x2b2bcdafc68c9a28!2sDepartemen%20Teknik%20Informatika!5e0!3m2!1sid!2sid!4v1677541058308!5m2!1sid!2sid" width="100%" height="553" style={border: 0;} allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
+
         </div>
     </div>
 
@@ -304,16 +256,17 @@
         <div class="lg:flex lg:flex-row font-space text-4xl lg:text-base font-normal text-white space-x-1.5 lg:visible justify-between">
             <div>
                 <p class="visible font-bold lg:visible lg:text-left text-center">
-                    14th International Conference <br>
-                    on Information, Communication <br> 
-                    Technology and System (ICTS) <br>2023
+                    International Conference on <br>
+                    Information and Communication <br>
+                    Technology and Systems (ICTS) 2027 <br>
+                    29&ndash;30 September 2027, Lombok, Indonesia
                 </p>
                     
             </div>
             <br></br>
             <div>
                 <p class="visible item-center lg:visible lg:text-left text-center">
-                    <span class="font-bold">Dr. Baskoro Adi Pratomo (General Chair) </span><br>
+                    <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
                     Institut Teknologi Sepuluh Nopember (ITS) <br>
@@ -325,7 +278,7 @@
             <br></br>
             <div class="item-center text-center">
                 <p class="font-bold mb-8">
-                    “Securing the future, one byte at a time”
+                    “Empowering the Future through Intelligent and Connected Technologies”
                 </p>
                 <img class="h-20 lg:h-10 mx-auto" src="./assets/img/logofooter.svg" alt="" />
             </div>

@@ -2,7 +2,29 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
-### 2026-12-07, CI follow-up on PR #1, Claude for Thoriq
+### 2026-12-07, Phase 4 (priority content update) and Vercel preview, Thoriq
+
+**Changes**
+- All 5 pages: page titles, hero subtitle, footer and logo now show ICTS 2027 (29 to 30 September 2027, Lombok, Indonesia), the 2027 slogan and the new General Chair. `<html lang="en">` added.
+- Home: rewrote "What is ICTS" without the 2023 edition number or an unconfirmed IEEE claim for 2027 (past IEEE co-sponsorship is stated as history). Removed the CyberDas 2023 block. Important dates image replaced by a text list: conference date confirmed, other dates "To be announced". 2023 keynote speakers and "Supported by" logos replaced by "to be announced". Venue text now says Lombok, venue to be announced; the ITS Surabaya map was removed.
+- Committee: General Chair Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. and TPC Nurul Fajrin Ariyani, S.Kom., M.Sc. with new photos (cropped to 600x600 JPG in `public/assets/img/committee/`). Student committee replaced with Ibrahim Ferel and Kemas Muhammad Athariq. Scientific and publication committee lists kept unchanged, as instructed (scientific list still incomplete).
+- Submission guidelines: 2023 fees removed ("will be announced"), EDAS 2023 link removed (2027 link to be announced), IEEE paragraph reworded as past editions.
+- Registration guidelines: "ICTS 2023" changed to "ICTS 2027", old PDF eXpress conference ID 58770X removed (2027 ID to be announced).
+- Program schedule: 2023 schedule table (rooms, Zoom links, paper list) removed; page now says the 2027 schedule will be published once confirmed.
+- New interim logo `logo-icts-2027.png`, same style as the 2023 logo with the year changed. It is a placeholder until the official 2027 logo exists.
+- Removed 11 image files that were only used by 2023 content (mascots, speakers, 2023 logo, 2023 timeline, old committee photos). They remain in git history.
+- Added `tests/Feature/PublicPagesTest.php` (12 checks across the 5 pages).
+- Vercel: added `api/index.php`, `vercel.json` (runtime `vercel-php@0.6.2`, PHP 8.2) and `.vercelignore`. In the Vercel project `icts-2026-preview`: Root Directory set to `public_html/conf/icts`, Node 22.x, and production-safe environment variables added (`APP_DEBUG=false`, logs to stderr, caches in `/tmp`, `APP_KEY` stored as a sensitive variable).
+
+**Tests**
+- `php vendor/bin/phpunit`: OK, 14 tests, 45 assertions (local, PHP 8.3 with platform checks skipped).
+- Rendered all 5 pages at 375 px and 1280 px: no broken images, no page errors, no "2023" text left.
+
+**Not changed (needs approval or data)**
+- Mobile header and layout (waits for Chair approval of the design proposal).
+- Footer logos (ITS, Informatics, IEEE Indonesia Section) and the secretariat address and email are unchanged. Confirm whether the IEEE logo should stay for 2027.
+
+### 2026-12-07, CI follow-up on PR #1, Thoriq
 
 **Changes**
 - `ci.yml`: Pint and composer audit jobs now always finish green and report findings as a warning annotation plus job summary, instead of showing a red X. Reason: on the first CI run (head `4912721`) both jobs showed as failed even though they were meant to be non-blocking, which made the PR look broken.
@@ -14,7 +36,7 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 **Issues found**
 - An existing Vercel project `icts-2026-preview` is connected to this repo. It built PR #1 as "Ready", but the deployment returns `404 NOT_FOUND` at `/`, because no PHP runtime or root directory is configured. It needs the setup in `DEPLOYMENT.md` before it serves the site.
 
-### 2026-12-07, Phase 0 to 3 (initialization), Claude for Thoriq
+### 2026-12-07, Phase 0 to 3 (initialization), Thoriq
 
 **Changes**
 - Added documentation set: `docs/PROJECT_OVERVIEW.md`, `ARCHITECTURE.md`, `CONTENT_INVENTORY.md`, `RESPONSIVE_AUDIT.md`, `DESIGN_SYSTEM.md`, `DEPLOYMENT.md`, `GITHUB_SETUP.md`, `CHAIR_REVIEW_PACKAGE.md`, this log.
