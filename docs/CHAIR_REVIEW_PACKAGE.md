@@ -7,7 +7,7 @@ Legend: **[FACT]** verified, **[PROPOSAL]** our recommendation, needs your decis
 
 ## 1. Condition of the current website
 
-- [FACT] The code we hold is still the **ICTS 2023** site: 5 pages (Home, Committee, Submission Guidelines, Registration Guidelines, Program Schedule).
+- [FACT, updated 8 Dec 2026] The 5 pages now show ICTS 2027 content (dates, chair, TPC, slogan; fees and other dates marked "to be announced") and work on phones. When this package was first written the code was still the **ICTS 2023** site: 5 pages (Home, Committee, Submission Guidelines, Registration Guidelines, Program Schedule).
 - [FACT] The live site at elib.its.ac.id/conf/icts is **down** (server error 504 on 7 Dec 2026).
 - [FACT] Older saved copies of the live site show it was partly updated to **ICTS 2025** (home, guidelines, registration), but that 2025 version is **not** in our code repository. It only exists on the cPanel server or its backups.
 - [FACT] The site runs on software versions that no longer receive security updates (Laravel 9 since Feb 2024, PHP 8.0 since Nov 2023).

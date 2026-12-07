@@ -15,7 +15,7 @@ Verification status values:
 
 | ID | Source | Result (2026-12-07) |
 |---|---|---|
-| S1 | GitHub repo `kemasathariq/ICTS-2026`, `main` @ `4130c80` | Read in full. Content is ICTS **2023** (14th edition) |
+| S1 | GitHub repo `kemasathariq/ICTS-2027` (then named `ICTS-2026`), `main` @ `4130c80` | Read in full. Content is ICTS **2023** (14th edition) |
 | S2 | Live site `https://elib.its.ac.id/conf/icts/` | **Down.** Returned `504 Gateway Time-out` (nginx/1.10.3) when opened in a browser at about 18:14 UTC |
 | S3 | Cached copies of S2 served by a web fetch tool (capture date unknown) | Home, guidelines and registration show ICTS **2025** (15th edition). Committee and program schedule still show 2023 |
 | S4 | ITS Informatics news post "Call for Papers ICTS 2025", published 2025-03-27 ([link](https://www.its.ac.id/informatika/en/call-for-papers-icts-2025-ai-for-now-and-next-delivering-solutions-and-driving-vision/)) | 2025 theme, dates, venue, chair, EDAS link |
