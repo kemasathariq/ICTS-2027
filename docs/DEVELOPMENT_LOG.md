@@ -2,6 +2,26 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-08, Mobile header fix and public preview, Thoriq
+
+**Problem**
+- On phones and narrow windows the header showed a huge logo and four giant stacked links that filled the whole first screen, and there was no menu button. Body text was also sized for desktop, so pages scrolled sideways on phones.
+- Footer partner logos (ITS, Informatics, IEEE Indonesia Section) showed as black boxes in Safari.
+- Root cause: no `<meta name="viewport">` tag, so phones rendered at about 980px wide, and the original phone sizes (text-4xl to text-9xl, h-36 logo) were picked to compensate. The footer was one SVG wrapping three PNGs in `<pattern>`, which Safari does not paint in an `<img>`.
+
+**Changes**
+- New shared header `resources/views/partials/nav.blade.php`, included by all 5 pages (was copied 5 times). Below 1024px the links fold into a menu button (a `<details>` element, so it works without JavaScript). The current page is highlighted and marked `aria-current="page"`.
+- Viewport meta tag added to all pages. Google Fonts link added for Poppins and Space Grotesk, which the Tailwind config already named but never loaded (visitors without these fonts installed saw a serif fallback).
+- Phone-only sizes reduced (for example text-9xl to text-5xl, text-4xl body to text-base, mx-24 side margins to 0). Every desktop (`lg:`) size is unchanged, so the desktop layout is the same. Checked: no sideways scroll at 390px and 768px on all 5 pages.
+- Footer logos split into three PNG files in `public/assets/img/footer/` with alt text; `logofooter.svg` removed.
+- Tests: `test_page_is_mobile_ready` (5 pages) and `test_header_marks_the_current_page`. Full suite: 20 tests, 71 assertions, OK.
+
+**Vercel**
+- Vercel Authentication turned off for project icts-2026-preview (user decision, 2026-12-08), so the Chair can open preview links without a Vercel account. The site holds only public content.
+
+**Not changed**
+- Visual redesign, colors and page structure (still waiting for Chair approval).
+
 ### 2026-12-07, Phase 4 (priority content update) and Vercel preview, Thoriq
 
 **Changes**
