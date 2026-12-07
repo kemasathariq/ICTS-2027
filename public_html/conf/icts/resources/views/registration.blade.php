@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <title>Registration Guidelines - ICTS 2027</title>
   <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSRWN3075V"></script>
@@ -37,63 +41,33 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
-    <nav class="sticky w-full bg-primary shadow-lg top-0 z-50 rounded-b-3xl">
-        <div class="justify-between px-8 py-4 mx-auto rounded-b-3xl lg:px-4 lg:max-w-7xl lg:items-center lg:flex">
-            <div>
-                <div class="flex items-center justify-between">
-                    <div class="ml-10 py-3 lg:py-0 lg:mx-0">
-                        <a href="./">
-                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-icts-2027.png" alt="ICTS 2027 logo" />
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div>
-                <div class="flex-1 justify-self-center pb-3 mt-8 lg:block lg:pb-0 lg:mt-0">
-                    <ul class="text-center text-white justify-center space-y-8 lg:text-left lg:flex lg:space-x-16 lg:space-y-0">
-                        <li class="my-12 font-space font-bold text-4xl lg:text-lg lg:my-0 hover:scale-105 transition-all duration-300">
-                            <a href="./guidelines">Submission Guidelines</a>
-                        </li>
-                        <li class="my-12 font-space font-bold text-4xl lg:text-lg lg:my-0 hover:scale-105 transition-all duration-300">
-                            <a href="./registration">Registration Guidelines</a>
-                        </li>
-                        <li class="my-12 font-space font-bold text-4xl lg:text-lg lg:my-0 hover:scale-105 transition-all duration-300">
-                            <a href="./program-schedule">Program Schedule</a>
-                        </li>
-                        <li class="my-12 font-space font-bold text-4xl lg:text-lg lg:my-0 hover:scale-105 transition-all duration-300">
-                            <a href="./committee">Committees</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </nav>
+    @include('partials.nav')
 
-    <div class="bg-primary text-white relative -mt-12 px-8 lg:px-36 lg:py-4 z-0">
+    <div class="bg-primary text-white relative -mt-12 px-5 lg:px-36 lg:py-4 z-0">
         <div class="flex items-center h-screen">
             <img
-                class="invisible absolute left-0 sm:top-32 lg:visible lg:top-16 lg:absolute "
+                class="hidden absolute left-0 sm:top-32 lg:block lg:top-16 lg:absolute"
                 src="./assets/img/Asset 5 2.png"
                 alt="ast1"
             />
 
             <img
-                class="invisible fixed lg:visible lg:absolute lg:right-0 lg:top-0"
+                class="hidden fixed lg:block lg:absolute lg:right-0 lg:top-0"
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <div class="absolute px-10 lg:mt-0 lg:px-0">
+            <div class="absolute px-5 lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
-                    <p class="font-space text-9xl lg:text-9xl font-bold">
+                    <p class="font-space text-5xl lg:text-9xl font-bold">
                         REGIST GUIDELINES
                     </p>
-                    <p class="text-secondary font-medium text-5xl sm:text-4xl lg:text-3xl">
+                    <p class="text-secondary font-medium text-3xl sm:text-4xl lg:text-3xl">
                         International Conference on Information and Communication Technology
                         and Systems (ICTS) 2027
                     </p>
                 </div>
                 <a href="#the-paper">
-                    <button class="bg-secondary py-3 px-9 text-primary rounded-lg font-bold text-4xl sm:text-3xl lg:text-xl hover:scale-105 transition-all duration-300">
+                    <button class="bg-secondary py-3 px-5 text-primary rounded-lg font-bold text-base sm:text-3xl lg:text-xl hover:scale-105 transition-all duration-300 lg:px-9">
                         Learn More!
                     </button>
                 </a>
@@ -101,9 +75,10 @@
         </div>
         
         {{-- Paper Registration --}}
-        <div id="the-paper" class="mt-30 mb-32 lg:mr-96">
-            <div class="flex items-center -mx-8 lg:-mx-36 space-x-8">
+        <div id="the-paper" class="mt-30 mb-16 lg:mr-96 lg:mb-32">
+            <div class="flex items-center -mx-5 lg:-mx-36 space-x-4 lg:space-x-8">
             <svg
+                class="h-8 w-12 shrink-0 lg:h-[60px] lg:w-24"
                 width="96"
                 height="60"
                 viewBox="0 0 96 60"
@@ -112,11 +87,11 @@
             >
                 <rect width="95.3547" height="60" fill="#E2FF56" />
             </svg>
-            <p class="font-space text-6xl font-extrabold">
-                Paper <span class="text-secondary text-7xl">REGISTRATION</span>
+            <p class="font-space text-4xl font-extrabold lg:text-6xl">
+                Paper <span class="text-secondary text-4xl lg:text-7xl">REGISTRATION</span>
             </p>
             </div>
-                <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
+                <div class="text-base mx-0 text-left lg:text-left lg:text-xl lg:-mx-4">
                     <p class="my-6 font-bold">
                         Uploading your paper to IEEE PDF Express:
                     </p>
@@ -256,10 +231,10 @@
         </div>
     </div>
 
-    <footer class="-mt-10 bg-primary py-4 px-8 pt-24 pb-24 lg:pb-2 lg:pt-9 lg:px-28 mx-auto items-center drop-shadow-2xl shadow-2xl z-50 rounded-t-3xl">
-        <div class="lg:flex lg:flex-row font-space text-4xl lg:text-base font-normal text-white space-x-1.5 lg:visible justify-between">
+    <footer class="-mt-10 bg-primary py-4 px-5 pt-24 pb-24 lg:pb-2 lg:pt-9 lg:px-28 mx-auto items-center drop-shadow-2xl shadow-2xl z-50 rounded-t-3xl">
+        <div class="lg:flex lg:flex-row font-space text-base lg:text-base font-normal text-white space-x-1.5 lg:block justify-between">
             <div>
-                <p class="visible font-bold lg:visible lg:text-left text-center">
+                <p class="visible font-bold lg:block lg:text-left text-center">
                     International Conference on <br>
                     Information and Communication <br>
                     Technology and Systems (ICTS) 2027 <br>
@@ -269,7 +244,7 @@
             </div>
             <br></br>
             <div>
-                <p class="visible item-center lg:visible lg:text-left text-center">
+                <p class="visible item-center lg:block lg:text-left text-center">
                     <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
@@ -284,7 +259,11 @@
                 <p class="font-bold mb-8">
                     “Empowering the Future through Intelligent and Connected Technologies”
                 </p>
-                <img class="h-20 lg:h-10 mx-auto" src="./assets/img/logofooter.svg" alt="" />
+                <div class="flex flex-wrap items-center justify-center gap-6 lg:gap-8">
+                    <img class="h-10 w-auto" src="./assets/img/footer/its-advancing-humanity.png" alt="Institut Teknologi Sepuluh Nopember" width="133" height="40" loading="lazy" />
+                    <img class="h-10 w-auto" src="./assets/img/footer/informatics-its.png" alt="Department of Informatics, ITS" width="57" height="40" loading="lazy" />
+                    <img class="h-10 w-auto" src="./assets/img/footer/ieee-indonesia-section.png" alt="IEEE Indonesia Section" width="104" height="40" loading="lazy" />
+                </div>
             </div>
         </div>
 

@@ -68,4 +68,26 @@ class PublicPagesTest extends TestCase
         $response->assertDontSee('IDR', false);
         $response->assertDontSee('USD', false);
     }
+
+    /**
+     * @dataProvider publicPages
+     */
+    public function test_page_is_mobile_ready(string $path): void
+    {
+        $response = $this->get($path);
+
+        // Without this tag phones render the page at desktop width (the header bug).
+        $response->assertSee('<meta name="viewport" content="width=device-width, initial-scale=1">', false);
+        // Shared header with a menu button for small screens.
+        $response->assertSee('id="site-menu"', false);
+        $response->assertSee('aria-label="Open menu"', false);
+        // Footer logos are plain images (the old SVG showed black boxes in Safari).
+        $response->assertDontSee('logofooter.svg', false);
+        $response->assertSee('assets/img/footer/ieee-indonesia-section.png', false);
+    }
+
+    public function test_header_marks_the_current_page(): void
+    {
+        $this->get('/committee')->assertSee('aria-current="page"', false);
+    }
 }
