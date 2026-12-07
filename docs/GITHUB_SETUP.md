@@ -11,7 +11,7 @@ These are settings for the repository owner to apply in the GitHub web UI. They 
 | `.github/dependabot.yml` | Weekly Composer and monthly Actions update PRs, Laravel majors ignored |
 | `.github/pull_request_template.md` | Checklist for accuracy, testing, docs, security |
 | `.github/ISSUE_TEMPLATE/*` | Bug report, content update, development task |
-| `.github/CODEOWNERS` | Review ownership (add Ferel's username) |
+| `.github/CODEOWNERS` | Review ownership (Thoriq and Ferel, `@ibrahimferel`) |
 | `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md` | Team rules |
 
 ## 2. Branch protection for `main` (recommended)
@@ -38,11 +38,11 @@ Docs: [About rulesets](https://docs.github.com/en/repositories/configuring-branc
 
 ## 4. Labels
 
-`bug`, `content`, `task`, `ui`, `responsive`, `accessibility`, `infrastructure`, `ci`, `dependencies`, `docs`, `needs-chair-approval`, `blocked`, `triage`.
+See `docs/TEAM_WORKFLOW.md` for the label set in use (area, blocked, owner, phase).
 
 ## 5. Project board (optional)
 
-GitHub Projects board with columns: Backlog, Ready, In progress, In review, Needs Chair approval, Done. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
+GitHub Projects board with columns: Backlog, Ready, In progress, In review, Blocked, Done. Steps are in `docs/TEAM_WORKFLOW.md`. Chair approval is tracked with the `needs-chair-approval` and `blocked/chair` labels. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
 
 ## 6. Vercel connection
 
@@ -50,4 +50,4 @@ Import the repo in Vercel, set Root Directory to `public_html/conf/icts`, add en
 
 ## 7. Repository name
 
-The repository is called `ICTS-2026` but the event is ICTS 2027. Renaming (for example to `icts-website`) is possible; GitHub redirects the old URL. Decide before connecting Vercel and cPanel, because both store the repo URL.
+The repository was renamed from `ICTS-2026` to `ICTS-2027` on 2026-12-07 to match the event. GitHub redirects the old URL, but Vercel and cPanel store the repo URL, so check both after the rename. The Vercel project was renamed to `icts-2027-preview`.
