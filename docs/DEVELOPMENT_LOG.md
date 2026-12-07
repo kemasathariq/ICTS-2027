@@ -113,4 +113,4 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 
 **Update, same day:** Ferel's GitHub username (`ibrahimferel`) received. Added to `.github/CODEOWNERS`. Still manual: invite Ferel as collaborator with Write access (`docs/GITHUB_SETUP.md` section 3), since a CODEOWNERS entry only works for users with write access.
 
-**Update, same day:** repository renamed to `ICTS-2027`. Updated the security advisory link in `.github/ISSUE_TEMPLATE/config.yml` and `docs/GITHUB_SETUP.md` section 7. Remaining 2026 references: the Vercel project name `icts-2026-preview`, and `docs/CONTENT_INVENTORY.md` source row S1, which cites the repo as it was named when read.
+**Update, same day:** repository renamed to `ICTS-2027`. Updated the security advisory link in `.github/ISSUE_TEMPLATE/config.yml` and `docs/GITHUB_SETUP.md` section 7. The Vercel project is now named `icts-2027-preview`. Other naming fixes are on branch `chore/align-icts-2027-naming`.
