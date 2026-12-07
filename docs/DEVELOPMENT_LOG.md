@@ -12,6 +12,7 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 **Changes**
 - New shared header `resources/views/partials/nav.blade.php`, included by all 5 pages (was copied 5 times). Below 1024px the links fold into a menu button (a `<details>` element, so it works without JavaScript). The current page is highlighted and marked `aria-current="page"`.
 - Viewport meta tag added to all pages. Google Fonts link added for Poppins and Space Grotesk, which the Tailwind config already named but never loaded (visitors without these fonts installed saw a serif fallback).
+- Hero text block is limited to the screen width on phones.
 - Phone-only sizes reduced (for example text-9xl to text-5xl, text-4xl body to text-base, mx-24 side margins to 0). Every desktop (`lg:`) size is unchanged, so the desktop layout is the same. Checked: no sideways scroll at 390px and 768px on all 5 pages.
 - Footer logos split into three PNG files in `public/assets/img/footer/` with alt text; `logofooter.svg` removed.
 - Tests: `test_page_is_mobile_ready` (5 pages) and `test_header_marks_the_current_page`. Full suite: 20 tests, 71 assertions, OK.
