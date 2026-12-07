@@ -103,7 +103,7 @@ If the host does not allow this, add deny rules in `public_html/conf/icts/.htacc
 
 | Environment | Branch | Host | Purpose |
 |---|---|---|---|
-| Local | any | `docker compose up` (PHP 8.0) or `php artisan serve` | Development |
+| Local | any | `php artisan serve` on PHP 8.0 to 8.2 (Docker file exists but is untested) | Development |
 | Preview | every pull request | Vercel Preview | Review by the team and the Chair |
 | Production | `main` | Vercel (interim), cPanel (final) | Public site |
 

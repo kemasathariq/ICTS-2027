@@ -1,12 +1,12 @@
 # Continuous integration for the ICTS website.
-# Runs on every pull request and on pushes to main.
+# Runs on every pull request and on pushes to main and staging.
 # PHP 8.0 = current cPanel handler (ea-php80). PHP 8.2 = planned Vercel runtime (vercel-php@0.6.2).
 name: CI
 
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, staging]
   workflow_dispatch:
 
 permissions:

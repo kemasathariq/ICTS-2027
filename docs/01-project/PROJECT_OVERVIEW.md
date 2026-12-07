@@ -1,6 +1,6 @@
 # Project Overview, ICTS 2027 Website
 
-Last updated: 2026-12-07.
+Last updated: 2026-12-08. New team member? Start with [ONBOARDING.md](ONBOARDING.md).
 
 ## Event (confirmed facts only)
 
@@ -28,14 +28,14 @@ Suggested split (to agree between the two developers): Thoriq leads content reco
 
 ## Phases and status
 
-| Phase | Description | Status (2026-12-07) |
+| Phase | Description | Status (2026-12-08) |
 |---|---|---|
 | 0 | Repository discovery and technical audit | Done, [ARCHITECTURE.md](../03-engineering/ARCHITECTURE.md) |
 | 1 | Legacy content recovery and inventory | Partly done. 2025 code blocked by cPanel outage. [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md) |
 | 2 | UI/UX and responsive audit, references | Done, [RESPONSIVE_AUDIT.md](../02-design/RESPONSIVE_AUDIT.md), [DESIGN_SYSTEM.md](../02-design/DESIGN_SYSTEM.md) |
 | 3 | General Chair approval gate | Package ready, [CHAIR_REVIEW_PACKAGE.md](CHAIR_REVIEW_PACKAGE.md). Waiting for review |
-| 4 | Implement approved changes | Not started |
-| 5 | Testing and QA | Not started. CI prepared |
+| 4 | Implement approved changes | Partly done: content updated to ICTS 2027 (confirmed facts only) and mobile header fixed. Redesign waits for phase 3 |
+| 5 | Testing and QA | CI runs tests on PHP 8.0 and 8.2 for every PR. Full QA pass (issue #15) not started |
 
 ## Out of scope unless approved
 

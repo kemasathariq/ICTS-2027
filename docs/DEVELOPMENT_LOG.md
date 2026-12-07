@@ -2,6 +2,26 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-08, Onboarding guide, AGENTS.md and playbooks, Thoriq
+
+**Changes**
+- New `docs/01-project/ONBOARDING.md`: glossary, access checklist, read order, how to run the site, current state, first PR walkthrough, how to send work to the Chair, what to do when something breaks.
+- New `AGENTS.md` (root): hard rules for any AI assistant in this repo, where things are, run and test commands, which playbook to use.
+- Six playbooks added in `docs/playbooks/`: frontend, backend, devops, docs-and-devlog, qa, content-facts. Index updated.
+- README: "New here?" section and map rows for ONBOARDING and AGENTS.md. Run instructions now show only the native PHP path; Docker marked untested.
+- PROJECT_OVERVIEW: phase 4 and 5 status updated.
+- CI also runs on pushes to `staging`.
+
+**Decisions**
+- AGENTS.md approved by Thoriq on 2026-12-08 as the shared rules file for AI assistants.
+
+**Tests**
+- Script check: every relative link in the markdown files resolves to an existing file.
+
+**Outstanding**
+- Close issues #10, #11 and #13, which are done in code.
+- Test or fix `docker-compose.yml`.
+
 ### 2026-12-08, Documentation structure, Thoriq
 
 **Changes**
