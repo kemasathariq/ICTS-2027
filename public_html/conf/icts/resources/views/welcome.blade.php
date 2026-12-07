@@ -56,7 +56,7 @@
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <div class="absolute px-5 lg:mt-0 lg:px-0">
+            <div class="absolute inset-x-0 px-5 lg:inset-x-auto lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
                     <p class="font-space text-5xl lg:text-9xl font-bold">
                         CALL FOR PAPERS —
