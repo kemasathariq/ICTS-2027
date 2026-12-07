@@ -55,3 +55,17 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 - Full committee data (pending, see `CONTENT_INVENTORY.md`).
 - Team decision on Vercel account, repository rename, branch protection.
 - Commit and push of this documentation, after the team approves.
+
+## 2026-12-07: RFC 0001 and interactive prototype
+
+**Done**
+- Added `docs/rfc/0001-website-modernization.md` (problem, 3 options, trade-offs, migration cost, rollback, decisions for the Chair).
+- Added `docs/prototype/` with a clickable HTML prototype, user flow, 7 design annotations, system design and frontend effort notes.
+
+**Tests performed and results**
+- Headless Chromium at 375, 768 and 1280 px: no horizontal overflow on the 4 prototype screens, header 64 px (375, 768) and 72 px (1280), menu opens and closes with Escape.
+- Not tested: real phones, screen readers, full contrast check.
+
+**Outstanding**
+- Chair decision on RFC 0001. No Figma file yet (see `docs/prototype/README.md`).
+- PHP version on the ICTS cPanel is unknown. It gates Option B.
