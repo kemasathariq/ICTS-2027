@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-  <title>Guidelines - ICTS 2023</title>
+  <title>Submission Guidelines - ICTS 2027</title>
   <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSRWN3075V"></script>
     <script>
@@ -43,7 +43,7 @@
                 <div class="flex items-center justify-between">
                     <div class="ml-10 py-3 lg:py-0 lg:mx-0">
                         <a href="./">
-                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-header.png" alt="ICTS 2023 Logo" />
+                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-icts-2027.png" alt="ICTS 2027 logo" />
                         </a>
                     </div>
                 </div>
@@ -82,19 +82,14 @@
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <img
-                class="invisible top-96 lg:-top-16 lg:visible lg:absolute lg:right-0"
-                src="./assets/img/guidelines-hero.png"
-                alt="icts"
-            />
             <div class="absolute px-10 lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
                     <p class="font-space text-9xl lg:text-9xl font-bold">
                         SUBMISSION GUIDELINES
                     </p>
                     <p class="text-secondary font-medium text-5xl sm:text-4xl lg:text-3xl">
-                        14th International Conference on Information, Communication Technology
-                        and System (ICTS)
+                        International Conference on Information and Communication Technology
+                        and Systems (ICTS) 2027
                     </p>
                 </div>
                 <a href="#the-paper">
@@ -199,7 +194,7 @@
                     IEEEXplore Indexing
                 </p>
                 <div class="flex flex-col space-y-2">
-                    ICTS 2023 is technically co-sponsored by IEEE. Therefore, we have the opportunity to include your submitted paper to be indexed by IEEEXplore. However, to ensure the quality of the paper, the committee will select papers that are suitable for indexing. We define papers that are not suitable for indexing are papers that:
+                    Previous editions of ICTS were technically co-sponsored by IEEE, which gave accepted papers the opportunity to be indexed by IEEE Xplore. The publication and indexing arrangement for ICTS 2027 will be announced. To ensure the quality of the proceedings, the committee selects papers that are suitable for indexing. We define papers that are not suitable for indexing are papers that:
                     <ol class="flex flex-col space-y-2 list-disc ml-6 my-2">
                         <li>
                             not presented or presented by someone who is not on the paper’s author list,
@@ -270,48 +265,10 @@
                 </p>
             </div>
             <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
-                <p class="my-6 font-bold">
-                    Authors – Early Bird (before the 1st of September 2023)
+                <p class="my-6">
+                    Registration fees for ICTS 2027 will be announced soon.
                 </p>
-                <ol class="flex flex-col space-y-2 list-disc ml-6 my-2">
-                    <li>
-                    (STUDENT) Indonesian: IDR 1,750,000
-                    </li>
-                    <li>
-                    (STUDENT) International: USD 175
-                    </li>
-                    <li>
-                    (NON-STUDENT) Indonesian: IDR 2,000,000
-                    </li>
-                    <li>
-                    (NON-STUDENT) International: USD 200
-                    </li>
-                </ol>
-
             </div>
-            <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
-                <p class="my-6 font-bold">
-                    Authors – Regular Price
-                </p>
-                <ol class="flex flex-col space-y-2 list-disc ml-6 my-2">
-                    <li>
-                    (STUDENT) Indonesian: IDR 2,000,000
-                    </li>
-                    <li>
-                    (STUDENT) International: USD 190
-                    </li>
-                    <li>
-                    (NON-STUDENT) Indonesian: IDR 2,500,000
-                    </li>
-                    <li>
-                    (NON-STUDENT) International: USD 250
-                    </li>
-                </ol>
-            </div>
-
-            <p class="ml-24 my-6 font-bold text-secondary text-4xl lg:-mx-4 lg:text-2xl hover:scale-110 transition-all duration-300">
-                A 10% additional discount is available for IEEE members.
-            </p>
         </div>
 
         {{-- Submission PAGE --}}
@@ -330,16 +287,10 @@
                 Submission <span class="text-secondary text-7xl">PAGE</span>
             </p>
             </div>
-            <div class="ml-24 text-4xl lg:text-xl lg:flex lg:flex-row lg:space-x-6 my-6 items-center lg:-mx-4 ">
-                <p class="">
-                    All papers can be submitted to our page on EDAS.
+            <div class="ml-24 text-4xl lg:text-xl my-6 lg:-mx-4">
+                <p>
+                    All papers will be submitted through EDAS. The ICTS 2027 submission link will be announced soon.
                 </p>
-                <br></br>
-                <a href="https://icts2023.edas.info/" target="_blank">
-                    <button class="bg-secondary py-3 px-9 text-primary rounded-lg font-bold text-4xl sm:text-3xl lg:text-xl hover:scale-105 transition-all duration-300">
-                        Proceed to EDAS!
-                    </button>
-                </a>
             </div>
         </div>
     </div>
@@ -348,16 +299,17 @@
         <div class="lg:flex lg:flex-row font-space text-4xl lg:text-base font-normal text-white space-x-1.5 lg:visible justify-between">
             <div>
                 <p class="visible font-bold lg:visible lg:text-left text-center">
-                    14th International Conference <br>
-                    on Information, Communication <br> 
-                    Technology and System (ICTS) <br>2023
+                    International Conference on <br>
+                    Information and Communication <br>
+                    Technology and Systems (ICTS) 2027 <br>
+                    29&ndash;30 September 2027, Lombok, Indonesia
                 </p>
                     
             </div>
             <br></br>
             <div>
                 <p class="visible item-center lg:visible lg:text-left text-center">
-                    <span class="font-bold">Dr. Baskoro Adi Pratomo (General Chair) </span><br>
+                    <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
                     Institut Teknologi Sepuluh Nopember (ITS) <br>
@@ -369,7 +321,7 @@
             <br></br>
             <div class="item-center text-center">
                 <p class="font-bold mb-8">
-                    “Securing the future, one byte at a time”
+                    “Empowering the Future through Intelligent and Connected Technologies”
                 </p>
                 <img class="h-20 lg:h-10 mx-auto" src="./assets/img/logofooter.svg" alt="" />
             </div>

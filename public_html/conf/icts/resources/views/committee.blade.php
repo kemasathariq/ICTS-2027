@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-  <title>Committees - ICTS 2023</title>
+  <title>Committees - ICTS 2027</title>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSRWN3075V"></script>
     <script>
@@ -43,7 +43,7 @@
                 <div class="flex items-center justify-between">
                     <div class="ml-10 py-3 lg:py-0 lg:mx-0">
                         <a href="./">
-                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-header.png" alt="ICTS 2023 Logo" />
+                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-icts-2027.png" alt="ICTS 2027 logo" />
                         </a>
                     </div>
                 </div>
@@ -82,19 +82,14 @@
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <img
-                class="invisible top-96 lg:-top-10 lg:visible lg:absolute lg:right-0"
-                src="./assets/img/committee-hero.png"
-                alt="icts"
-            />
             <div class="absolute px-10 lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
                     <p class="font-space text-9xl lg:text-9xl font-bold">
                         THE — COMMITTEES
                     </p>
                     <p class="text-secondary font-medium text-5xl sm:text-4xl lg:text-3xl">
-                        14th International Conference on Information, Communication Technology
-                        and System (ICTS)
+                        International Conference on Information and Communication Technology
+                        and Systems (ICTS) 2027
                     </p>
                 </div>
                 <a href="#general">
@@ -124,26 +119,20 @@
             <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
                 <div class="my-16 space-y-16 lg:space-x-20 lg:space-y-0 lg:ml-6 lg:my-8 lg:flex lg:flex-row items-end">
                     <div class="text-center font-space text-4xl">
-                        <img class="h-96 mx-auto lg:w-180 lg:h-44 hover:scale-105 transition-all duration-300" src="./assets/img/baskoro.png" alt="" />
+                        <img class="h-96 w-96 mx-auto lg:h-44 lg:w-44 rounded-full object-cover ring-8 ring-secondary" src="./assets/img/committee/general-chair-kelly-rossa-sungkono.jpg" alt="Portrait of Dr. Kelly Rossa Sungkono" width="600" height="600" loading="lazy" />
                         <br />
                         <p class="font-bold lg:text-xl">
-                            Dr. Baskoro Adi Pratomo
-                        </p>
-                        <p class="lg:text-xl">
-                            ITS, Indonesia
+                            Dr. Kelly Rossa Sungkono, S.Kom., M.Kom.
                         </p>
                         <p class="lg:text-xl">
                             as <span class="font-bold">GENERAL CHAIR</span>
                         </p>
                     </div>
                     <div class="text-center font-space text-4xl">
-                        <img class="h-96 mx-auto lg:h-32 lg:max-w-134 lg:max-h-134 rounded-full hover:scale-105 transition-all duration-300" src="./assets/img/ratih.png" alt="" />
+                        <img class="h-96 w-96 mx-auto lg:h-44 lg:w-44 rounded-full object-cover ring-8 ring-secondary" src="./assets/img/committee/tpc-nurul-fajrin-ariyani.jpg" alt="Portrait of Nurul Fajrin Ariyani" width="600" height="600" loading="lazy" />
                         <br />
                         <p class="font-bold lg:text-xl">
-                            Dr. Ratih Nur Esti Anggraini
-                        </p>
-                        <p class="lg:text-xl">
-                            ITS, Indonesia
+                            Nurul Fajrin Ariyani, S.Kom., M.Sc.
                         </p>
                         <p class="lg:text-xl">
                             as <span class="font-bold">TECHNICAL PROGRAM COMMITTEE</span>
@@ -272,9 +261,8 @@
             <div class="text-4xl mx-24 text-left lg:text-left lg:text-xl lg:-mx-4">
                 
                 <ol class="flex flex-col space-y-2 list-decimal ml-6 my-6">
-                    <li>Moh. Fadhil Rasyidin P. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
-                    <li>Nur Muhammad A. Y. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
-                    <li>Angela Oryza P. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Ibrahim Ferel (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Kemas Muhammad Athariq (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
                 </ol>
             </div>
         </div>
@@ -284,16 +272,17 @@
         <div class="lg:flex lg:flex-row font-space text-4xl lg:text-base font-normal text-white space-x-1.5 lg:visible justify-between">
             <div>
                 <p class="visible font-bold lg:visible lg:text-left text-center">
-                    14th International Conference <br>
-                    on Information, Communication <br> 
-                    Technology and System (ICTS) <br>2023
+                    International Conference on <br>
+                    Information and Communication <br>
+                    Technology and Systems (ICTS) 2027 <br>
+                    29&ndash;30 September 2027, Lombok, Indonesia
                 </p>
                     
             </div>
             <br></br>
             <div>
                 <p class="visible item-center lg:visible lg:text-left text-center">
-                    <span class="font-bold">Dr. Baskoro Adi Pratomo (General Chair) </span><br>
+                    <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
                     Institut Teknologi Sepuluh Nopember (ITS) <br>
@@ -305,7 +294,7 @@
             <br></br>
             <div class="item-center text-center">
                 <p class="font-bold mb-8">
-                    “Securing the future, one byte at a time”
+                    “Empowering the Future through Intelligent and Connected Technologies”
                 </p>
                 <img class="h-20 lg:h-10 mx-auto" src="./assets/img/logofooter.svg" alt="" />
             </div>

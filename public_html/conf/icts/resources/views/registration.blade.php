@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-  <title>Paper Regist - ICTS 2023</title>
+  <title>Registration Guidelines - ICTS 2027</title>
   <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSRWN3075V"></script>
     <script>
@@ -43,7 +43,7 @@
                 <div class="flex items-center justify-between">
                     <div class="ml-10 py-3 lg:py-0 lg:mx-0">
                         <a href="./">
-                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-header.png" alt="ICTS 2023 Logo" />
+                            <img class="about-img h-36 mr-3 lg:h-14 hover:scale-105 transition-all duration-300" src="./assets/img/logo-icts-2027.png" alt="ICTS 2027 logo" />
                         </a>
                     </div>
                 </div>
@@ -82,19 +82,14 @@
                 src="./assets/img/Asset 5 1.png"
                 alt="ast2"
             />
-            <img
-                class="invisible top-96 lg:-top-16 lg:visible lg:absolute lg:right-0"
-                src="./assets/img/guidelines-hero.png"
-                alt="icts"
-            />
             <div class="absolute px-10 lg:mt-0 lg:px-0">
                 <div class="flex flex-col space-y-8 mb-12 sm:w-2.5/3 lg:mb-8 lg:w-2/3">
                     <p class="font-space text-9xl lg:text-9xl font-bold">
                         REGIST GUIDELINES
                     </p>
                     <p class="text-secondary font-medium text-5xl sm:text-4xl lg:text-3xl">
-                        14th International Conference on Information, Communication Technology
-                        and System (ICTS)
+                        International Conference on Information and Communication Technology
+                        and Systems (ICTS) 2027
                     </p>
                 </div>
                 <a href="#the-paper">
@@ -130,7 +125,7 @@
                         Create an account on <b class="hover:scale-105 transition-all duration-300"><a href="https://ieee-pdf-express.org/" target="_blank">https://ieee-pdf-express.org</a></b>.
                     </li>
                     <li>
-                        Enter ICTS Conference ID: <b>58770X</b>
+                        Enter the ICTS 2027 Conference ID (to be announced).
                     </li>  
                     <li>
                         Upload your paper!
@@ -154,7 +149,7 @@
                         />
                     </div>
 
-                    <li>In the "Register" section, you will find a list of currently active conferences. Search for the "ICTS 2023" conference.</li>
+                    <li>In the "Register" section, you will find a list of currently active conferences. Search for the "ICTS 2027" conference.</li>
                     <div class="flex flex-row space-x-10 hover:scale-105 transition-all duration-300">
                         <img
                             src="./assets/img/Gambar2.svg"
@@ -162,7 +157,7 @@
                     </div>
 
                     <li>
-                    Click on the "Register Self" icon corresponding to the ICTS 2023 conference, which will take you to the registration page.
+                    Click on the "Register Self" icon corresponding to the ICTS 2027 conference, which will take you to the registration page.
                     </li>
                     <li>Review the available registration options and select the one that best suits your needs. To proceed, click on the "Cart" icon located on the right side.</li>
                     <div class="flex flex-row space-x-10 hover:scale-105 transition-all duration-300">
@@ -190,7 +185,7 @@
                     </div>
 
                     <li>
-                    The questionnaire will inquire about your attendance preference for ICTS 2023, whether it's online or offline.
+                    The questionnaire will inquire about your attendance preference for ICTS 2027, whether it's online or offline.
                     </li>
                     <div class="flex flex-row space-x-10 hover:scale-105 transition-all duration-300">
                         <img
@@ -241,7 +236,7 @@
                     </div>
 
                     <li>
-                        Lastly, navigate back to the homepage. Here, you should be able to view the active paper you registered for at the ICTS 2023 conference.
+                        Lastly, navigate back to the homepage. Here, you should be able to view the active paper you registered for at the ICTS 2027 conference.
                     </li>
                     <div class="flex flex-row space-x-10 hover:scale-105 transition-all duration-300">
                         <img
@@ -265,16 +260,17 @@
         <div class="lg:flex lg:flex-row font-space text-4xl lg:text-base font-normal text-white space-x-1.5 lg:visible justify-between">
             <div>
                 <p class="visible font-bold lg:visible lg:text-left text-center">
-                    14th International Conference <br>
-                    on Information, Communication <br> 
-                    Technology and System (ICTS) <br>2023
+                    International Conference on <br>
+                    Information and Communication <br>
+                    Technology and Systems (ICTS) 2027 <br>
+                    29&ndash;30 September 2027, Lombok, Indonesia
                 </p>
                     
             </div>
             <br></br>
             <div>
                 <p class="visible item-center lg:visible lg:text-left text-center">
-                    <span class="font-bold">Dr. Baskoro Adi Pratomo (General Chair) </span><br>
+                    <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
                     Institut Teknologi Sepuluh Nopember (ITS) <br>
@@ -286,7 +282,7 @@
             <br></br>
             <div class="item-center text-center">
                 <p class="font-bold mb-8">
-                    “Securing the future, one byte at a time”
+                    “Empowering the Future through Intelligent and Connected Technologies”
                 </p>
                 <img class="h-20 lg:h-10 mx-auto" src="./assets/img/logofooter.svg" alt="" />
             </div>
