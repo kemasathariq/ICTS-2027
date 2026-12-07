@@ -2,6 +2,18 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-08, Align names to ICTS 2027, Thoriq
+
+**Changes**
+- Repository renamed on GitHub from `ICTS-2026` to `ICTS-2027` (by Thoriq). Docs now use the new name; older log entries keep the name that was true at the time.
+- Vercel project renamed from `icts-2026-preview` to `icts-2027-preview`. The Chair link https://icts-2027-preview.vercel.app now points to the production build of `main`.
+- README status, `DEPLOYMENT.md` current situation and the Chair package status line updated to the current state.
+- `.env.example`: `APP_NAME` set to "ICTS 2027".
+- Work branches now use descriptive prefixes (`feature/`, `docs/`, `architecture/`, `chore/`).
+
+**Not changed**
+- `composer.json` package name (`laravel/laravel`), because changing it would need a new lock file.
+
 ### 2026-12-08, Mobile header fix and public preview, Thoriq
 
 **Problem**

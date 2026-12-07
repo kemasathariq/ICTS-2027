@@ -2,7 +2,7 @@
 
 Official website of the **International Conference on Information and Communication Technology and Systems (ICTS) 2027**, 29 to 30 September 2027, Lombok, Indonesia.
 
-> Status (2026-12-07): initialization phase. The code in this repository is still the ICTS 2023 site. Content and design updates wait for General Chair approval. See [docs/CHAIR_REVIEW_PACKAGE.md](docs/CHAIR_REVIEW_PACKAGE.md).
+> Status (2026-12-08): content updated to ICTS 2027 and mobile header fixed (merged in PR #20). Visual redesign waits for General Chair approval. Live preview: https://icts-2027-preview.vercel.app (Vercel project `icts-2027-preview`). See [docs/CHAIR_REVIEW_PACKAGE.md](docs/CHAIR_REVIEW_PACKAGE.md).
 
 ## Quick links
 

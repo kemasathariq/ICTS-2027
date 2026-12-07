@@ -1,6 +1,6 @@
 # Deployment and Operations
 
-Last updated: 2026-12-07. Status: Vercel preview configured (Option A). cPanel not yet deployed.
+Last updated: 2026-12-08. Status: Vercel preview live (Option A), serving `main`. cPanel not yet deployed.
 
 ## 1. Current situation
 
@@ -8,7 +8,9 @@ Last updated: 2026-12-07. Status: Vercel preview configured (Option A). cPanel n
 |---|---|
 | Target production host | cPanel (ITS elib server, `elib.its.ac.id/conf/icts/`) |
 | Production status | Down. `504 Gateway Time-out` from nginx/1.10.3 on 2026-12-07 about 18:14 UTC |
-| Interim host | Vercel, until cPanel is back |
+| Interim host | Vercel project `icts-2027-preview` (renamed from `icts-2026-preview` on 2026-12-08), until cPanel is back |
+| Preview link for the Chair | https://icts-2027-preview.vercel.app (public, no Vercel login) |
+| Repository | `kemasathariq/ICTS-2027` (renamed from `ICTS-2026` on 2026-12-07) |
 | App | Laravel 9.52.5, no database, 5 content pages |
 | Lock file PHP range | 8.0.2 up to below 8.3 (`nette/schema v1.2.3` blocks 8.3) |
 
