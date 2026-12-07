@@ -67,3 +67,5 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 
 **Outstanding**
 - The Projects board must be created in the GitHub web UI by the repository owner. Steps are in `docs/TEAM_WORKFLOW.md`, because Projects needs the GraphQL API, which was not available to the automated session.
+
+**Update, same day:** Ferel's GitHub username (`ibrahimferel`) received. Added to `.github/CODEOWNERS`. Still manual: invite Ferel as collaborator with Write access (`docs/GITHUB_SETUP.md` section 3), since a CODEOWNERS entry only works for users with write access.

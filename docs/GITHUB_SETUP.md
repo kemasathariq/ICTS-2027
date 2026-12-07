@@ -11,7 +11,7 @@ These are settings for the repository owner to apply in the GitHub web UI. They 
 | `.github/dependabot.yml` | Weekly Composer and monthly Actions update PRs, Laravel majors ignored |
 | `.github/pull_request_template.md` | Checklist for accuracy, testing, docs, security |
 | `.github/ISSUE_TEMPLATE/*` | Bug report, content update, development task |
-| `.github/CODEOWNERS` | Review ownership (add Ferel's username) |
+| `.github/CODEOWNERS` | Review ownership (Thoriq and Ferel, `@ibrahimferel`) |
 | `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md` | Team rules |
 
 ## 2. Branch protection for `main` (recommended)
