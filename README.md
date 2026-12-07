@@ -15,6 +15,7 @@ Official website of the **International Conference on Information and Communicat
 | [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Proposed colors, type, components |
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Vercel (interim) and cPanel (final) |
 | [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) | Dated log of every phase |
+| [docs/TEAM_WORKFLOW.md](docs/TEAM_WORKFLOW.md) | How the board, issues, PRs and dev log fit together |
 | [docs/GITHUB_SETUP.md](docs/GITHUB_SETUP.md) | Branch protection, labels, workflow |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to work on this repo |
 
