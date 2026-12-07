@@ -7,7 +7,7 @@ updates:
       day: monday
     open-pull-requests-limit: 5
     labels: [dependencies]
-    # Major framework upgrades are planned by hand (see docs/ARCHITECTURE.md).
+    # Major framework upgrades are planned by hand (see docs/03-engineering/ARCHITECTURE.md).
     ignore:
       - dependency-name: laravel/framework
         update-types: ['version-update:semver-major']

@@ -69,11 +69,11 @@ None. There is no Blade layout (`@extends`/`@yield`), no components, no partials
 
 Ordered by impact.
 
-1. **Repository is behind production.** Cached copies of the live site (elib.its.ac.id/conf/icts) show ICTS 2025 text on the home, guidelines and registration pages, while the repo still shows 2023. The 2025 version of the code is not in this repository. See `CONTENT_INVENTORY.md`.
+1. **Repository is behind production.** Cached copies of the live site (elib.its.ac.id/conf/icts) show ICTS 2025 text on the home, guidelines and registration pages, while the repo still shows 2023. The 2025 version of the code is not in this repository. See [CONTENT_INVENTORY.md](../01-project/CONTENT_INVENTORY.md).
 2. **End of life stack.** Laravel 9 security fixes ended 6 Feb 2024 ([Laravel 9 release notes](https://laravel.com/docs/9.x/releases)). PHP 8.0 reached end of life 26 Nov 2023 ([php.net EOL](https://www.php.net/eol.php)).
 3. **Known vulnerable dependencies.** `composer audit --locked` reported 86 advisories across 16 packages (run 2026-12-07). Most are reachable only through features this site does not use (for example Guzzle outbound HTTP), but the count will matter to any institutional security review.
 4. **Whole application inside the web root.** The cPanel layout puts `conf/icts/` (including `.env`, `storage/logs`, `vendor/`, `composer.lock`) under `public_html`. Only `index.php` redirects to `public/`. Unless the server blocks these paths elsewhere, files like `/conf/icts/.env` or `/conf/icts/storage/logs/laravel.log` may be downloadable. I cannot confirm this because the server is down. It must be checked when access returns.
-5. **No viewport meta tag** on any page. This is the root cause of the mobile header problem. See `RESPONSIVE_AUDIT.md`.
+5. **No viewport meta tag** on any page. This is the root cause of the mobile header problem. See [RESPONSIVE_AUDIT.md](../02-design/RESPONSIVE_AUDIT.md).
 6. **Tailwind Play CDN in production.** Tailwind's own docs say the Play CDN "is designed for development purposes only" ([Tailwind v3 Play CDN](https://v3.tailwindcss.com/docs/installation/play-cdn)). It compiles CSS in the browser on every visit and adds a third party dependency.
 7. **Duplicated markup** across 5 files (head, nav, footer), so content drifts easily.
 8. **Fonts not loaded.** Visitors without Poppins installed see the browser default font (often a serif font).
@@ -85,7 +85,7 @@ Ordered by impact.
 
 1. Recover the 2025 production code and content before editing (needs cPanel or a backup).
 2. Introduce one Blade layout with `partials/head`, `partials/header`, `partials/footer`, and move conference facts (name, dates, chair, contact) into one config file such as `config/conference.php`, so each fact lives in one place.
-3. Add the viewport meta tag and rebuild the header as a proper responsive component (details in `RESPONSIVE_AUDIT.md`).
+3. Add the viewport meta tag and rebuild the header as a proper responsive component (details in [RESPONSIVE_AUDIT.md](../02-design/RESPONSIVE_AUDIT.md)).
 4. Replace the Play CDN with a compiled Tailwind build through the existing Vite setup, and self host the chosen fonts.
 5. Plan the framework upgrade. Target Laravel 13 (security fixes until 17 Mar 2028, PHP 8.3 to 8.5) so the site stays supported through the event on 29 to 30 Sep 2027. Laravel 12 is not enough: its security fixes end 24 Feb 2027 ([Laravel release notes](https://raw.githubusercontent.com/laravel/docs/13.x/releases.md)). This depends on the PHP version the cPanel server can run, which is unknown.
 6. Set production defaults: `APP_DEBUG=false`, `LOG_LEVEL=warning` or `error`, daily log rotation.

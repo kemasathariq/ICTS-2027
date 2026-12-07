@@ -10,7 +10,7 @@ Last updated: 2026-12-07.
 - General Chair: Dr. Kelly Rossa Sungkono, S.Kom., M.Kom.
 - Technical Program Committee: Nurul Fajrin Ariyani, S.Kom., M.Sc.
 - Student Committee: Ibrahim Ferel (ITS, Indonesia), Kemas Muhammad Athariq (ITS, Indonesia)
-- Fees, important dates and full committee: **pending**. See `CONTENT_INVENTORY.md`.
+- Fees, important dates and full committee: **pending**. See [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md).
 
 ## Objective
 
@@ -30,10 +30,10 @@ Suggested split (to agree between the two developers): Thoriq leads content reco
 
 | Phase | Description | Status (2026-12-07) |
 |---|---|---|
-| 0 | Repository discovery and technical audit | Done, `ARCHITECTURE.md` |
-| 1 | Legacy content recovery and inventory | Partly done. 2025 code blocked by cPanel outage. `CONTENT_INVENTORY.md` |
-| 2 | UI/UX and responsive audit, references | Done, `RESPONSIVE_AUDIT.md`, `DESIGN_SYSTEM.md` |
-| 3 | General Chair approval gate | Package ready, `CHAIR_REVIEW_PACKAGE.md`. Waiting for review |
+| 0 | Repository discovery and technical audit | Done, [ARCHITECTURE.md](../03-engineering/ARCHITECTURE.md) |
+| 1 | Legacy content recovery and inventory | Partly done. 2025 code blocked by cPanel outage. [CONTENT_INVENTORY.md](CONTENT_INVENTORY.md) |
+| 2 | UI/UX and responsive audit, references | Done, [RESPONSIVE_AUDIT.md](../02-design/RESPONSIVE_AUDIT.md), [DESIGN_SYSTEM.md](../02-design/DESIGN_SYSTEM.md) |
+| 3 | General Chair approval gate | Package ready, [CHAIR_REVIEW_PACKAGE.md](CHAIR_REVIEW_PACKAGE.md). Waiting for review |
 | 4 | Implement approved changes | Not started |
 | 5 | Testing and QA | Not started. CI prepared |
 

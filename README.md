@@ -2,22 +2,37 @@
 
 Official website of the **International Conference on Information and Communication Technology and Systems (ICTS) 2027**, 29 to 30 September 2027, Lombok, Indonesia.
 
-> Status (2026-12-08): content updated to ICTS 2027 and mobile header fixed (merged in PR #20). Visual redesign waits for General Chair approval. Live preview: https://icts-2027-preview.vercel.app (Vercel project `icts-2027-preview`). See [docs/CHAIR_REVIEW_PACKAGE.md](docs/CHAIR_REVIEW_PACKAGE.md).
+> Status (2026-12-08): content updated to ICTS 2027 and mobile header fixed. Visual redesign waits for General Chair approval.
 
-## Quick links
+## Environments
 
-| Document | Purpose |
-|---|---|
-| [docs/PROJECT_OVERVIEW.md](docs/PROJECT_OVERVIEW.md) | Goals, team, phases, current status |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Stack, structure, technical debt |
-| [docs/CONTENT_INVENTORY.md](docs/CONTENT_INVENTORY.md) | Every content item, its source and approval status |
-| [docs/RESPONSIVE_AUDIT.md](docs/RESPONSIVE_AUDIT.md) | UI and mobile header findings |
-| [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Proposed colors, type, components |
-| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Vercel (interim) and cPanel (final) |
-| [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) | Dated log of every phase |
-| [docs/TEAM_WORKFLOW.md](docs/TEAM_WORKFLOW.md) | How the board, issues, PRs and dev log fit together |
-| [docs/GITHUB_SETUP.md](docs/GITHUB_SETUP.md) | Branch protection, labels, workflow |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to work on this repo |
+| Environment | Branch | Link | For |
+|---|---|---|---|
+| Staging | `staging` | https://icts-2027-staging.vercel.app | General Chair review before release |
+| Production (interim) | `main` | https://icts-2027-preview.vercel.app | Public, until cPanel is back |
+| Production (final) | `main` | `elib.its.ac.id/conf/icts/` (cPanel, currently down) | Public |
+
+Flow: `feature/...` → PR into `staging` → Chair approves on the staging link → release PR `staging` → `main`. Details in [TEAM_WORKFLOW.md](docs/03-engineering/TEAM_WORKFLOW.md).
+
+## Documentation map
+
+Start with the row that matches what you need. Every doc lives in one folder by topic.
+
+| Folder | Doc | Answers | Read it when |
+|---|---|---|---|
+| `docs/01-project/` | [PROJECT_OVERVIEW.md](docs/01-project/PROJECT_OVERVIEW.md) | What is this project, who is on it, which phase are we in? | Your first day |
+| | [CHAIR_REVIEW_PACKAGE.md](docs/01-project/CHAIR_REVIEW_PACKAGE.md) | What does the General Chair need to decide? | Before meeting the Chair |
+| | [CONTENT_INVENTORY.md](docs/01-project/CONTENT_INVENTORY.md) | Which conference facts are confirmed, and by whom? | Before changing any page text |
+| `docs/02-design/` | [DESIGN_SYSTEM.md](docs/02-design/DESIGN_SYSTEM.md) | Which colors, fonts and components do we use? (proposal) | Before UI work |
+| | [RESPONSIVE_AUDIT.md](docs/02-design/RESPONSIVE_AUDIT.md) | How does the site behave on phones, tablets and desktops? | Before layout fixes |
+| `docs/03-engineering/` | [ARCHITECTURE.md](docs/03-engineering/ARCHITECTURE.md) | How is the code built, and what is technical debt? | Before code changes |
+| | [TEAM_WORKFLOW.md](docs/03-engineering/TEAM_WORKFLOW.md) | How do issues, the board, branches, PRs and releases work? | Before starting any task |
+| | [GITHUB_SETUP.md](docs/03-engineering/GITHUB_SETUP.md) | Which GitHub settings, labels and rules are in place? | When changing repo settings |
+| `docs/04-operations/` | [DEPLOYMENT.md](docs/04-operations/DEPLOYMENT.md) | How do Vercel and cPanel deployments work? | Before deploying or changing hosting |
+| `docs/05-decisions/` | [README.md](docs/05-decisions/README.md) | What was decided, why, and by whom? | Before proposing a new direction |
+| `docs/playbooks/` | [README.md](docs/playbooks/README.md) | Step-by-step guides per role (frontend, backend, devops, docs, QA, content) | When you do that kind of task |
+| `docs/` | [DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) | What changed, when, and what was tested? | After every merged PR |
+| root | [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md) | Team rules, security reporting, release notes | As needed |
 
 ## Stack
 

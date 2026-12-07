@@ -12,7 +12,7 @@ These are settings for the repository owner to apply in the GitHub web UI. They 
 | `.github/pull_request_template.md` | Checklist for accuracy, testing, docs, security |
 | `.github/ISSUE_TEMPLATE/*` | Bug report, content update, development task |
 | `.github/CODEOWNERS` | Review ownership (Thoriq and Ferel, `@ibrahimferel`) |
-| `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md` | Team rules |
+| [CONTRIBUTING.md](../../CONTRIBUTING.md), [SECURITY.md](../../SECURITY.md), [CHANGELOG.md](../../CHANGELOG.md) | Team rules |
 
 ## 2. Branch protection for `main` (recommended)
 
@@ -38,15 +38,15 @@ Docs: [About rulesets](https://docs.github.com/en/repositories/configuring-branc
 
 ## 4. Labels
 
-See `docs/TEAM_WORKFLOW.md` for the label set in use (area, blocked, owner, phase).
+See [TEAM_WORKFLOW.md](TEAM_WORKFLOW.md) for the label set in use (area, blocked, owner, phase).
 
 ## 5. Project board (optional)
 
-GitHub Projects board with columns: Backlog, Ready, In progress, In review, Blocked, Done. Steps are in `docs/TEAM_WORKFLOW.md`. Chair approval is tracked with the `needs-chair-approval` and `blocked/chair` labels. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
+GitHub Projects board with columns: Backlog, Ready, In progress, In review, Blocked, Done. Steps are in [TEAM_WORKFLOW.md](TEAM_WORKFLOW.md). Chair approval is tracked with the `needs-chair-approval` and `blocked/chair` labels. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
 
 ## 6. Vercel connection
 
-Import the repo in Vercel, set Root Directory to `public_html/conf/icts`, add environment variables from `docs/DEPLOYMENT.md`. Vercel then builds a Preview for every PR and Production for `main`. No GitHub secret is needed for this route.
+Import the repo in Vercel, set Root Directory to `public_html/conf/icts`, add environment variables from [DEPLOYMENT.md](../04-operations/DEPLOYMENT.md). Vercel then builds a Preview for every PR and Production for `main`. No GitHub secret is needed for this route.
 
 ## 7. Repository name
 

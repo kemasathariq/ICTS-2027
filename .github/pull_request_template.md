@@ -12,7 +12,7 @@
 
 ## Content accuracy
 
-- [ ] Every conference fact in this PR is confirmed in `docs/CONTENT_INVENTORY.md` (section 1), or is shown as "To be announced"
+- [ ] Every conference fact in this PR is confirmed in [CONTENT_INVENTORY.md](../docs/01-project/CONTENT_INVENTORY.md) (section 1), or is shown as "To be announced"
 - [ ] No placeholder or guessed information is shown as official
 - [ ] General Chair approval needed: yes / no. If yes, link or quote the approval:
 
@@ -31,9 +31,9 @@ Notes on what was tested and the result:
 
 ## Documentation
 
-- [ ] `docs/DEVELOPMENT_LOG.md` updated
+- [ ] [DEVELOPMENT_LOG.md](../docs/DEVELOPMENT_LOG.md) updated
 - [ ] Other docs updated if behaviour or content changed
-- [ ] `CHANGELOG.md` updated (for user-visible changes)
+- [ ] [CHANGELOG.md](../CHANGELOG.md) updated (for user-visible changes)
 
 ## Security
 

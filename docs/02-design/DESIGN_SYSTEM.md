@@ -1,6 +1,6 @@
 # Design System, ICTS 2027 (PROPOSAL, not approved)
 
-Status: draft for General Chair review. Nothing here is final until approved (see `CHAIR_REVIEW_PACKAGE.md`).
+Status: draft for General Chair review. Nothing here is final until approved (see [CHAIR_REVIEW_PACKAGE.md](../01-project/CHAIR_REVIEW_PACKAGE.md)).
 Last updated: 2026-12-07.
 
 ## 1. Starting point: existing branding
@@ -69,7 +69,7 @@ No all-caps paragraphs. Uppercase only for short labels with letter spacing.
 
 | Component | Rules |
 |---|---|
-| Header | See `RESPONSIVE_AUDIT.md`, "Proposed header solution" |
+| Header | See [RESPONSIVE_AUDIT.md](RESPONSIVE_AUDIT.md), "Proposed header solution" |
 | Button, primary | `accent-700` background, white text, 44 px min height, 8 px radius, visible focus ring |
 | Button, secondary | White or transparent with 1 px border |
 | Links | Underlined in body text, never only color |

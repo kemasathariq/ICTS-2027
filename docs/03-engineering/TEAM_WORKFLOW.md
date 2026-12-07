@@ -9,7 +9,7 @@ How Thoriq and Ferel track work. Keep it simple and keep it current.
 | Issue | What needs doing, and why? | GitHub Issues |
 | Board | What state is each issue in? | GitHub Projects (kanban) |
 | Pull request | How was it done, and was it reviewed? | GitHub Pull Requests |
-| Dev log | What happened, what was decided, what was tested? | `docs/DEVELOPMENT_LOG.md` |
+| Dev log | What happened, what was decided, what was tested? | [DEVELOPMENT_LOG.md](../DEVELOPMENT_LOG.md) |
 
 Flow: one issue, one branch, one pull request. The PR says `Closes #N`, so the issue closes when the PR merges and the board moves it to Done. After merging, add an entry to the dev log.
 

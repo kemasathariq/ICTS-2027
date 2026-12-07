@@ -2,6 +2,19 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-08, Documentation structure, Thoriq
+
+**Changes**
+- Docs grouped by topic: `docs/01-project/`, `docs/02-design/` (with audit assets), `docs/03-engineering/`, `docs/04-operations/`, `docs/05-decisions/`, `docs/playbooks/`. `DEVELOPMENT_LOG.md` stays in `docs/`.
+- README rewritten as a map: environments table and one row per doc (what it answers, when to read it).
+- New `docs/05-decisions/README.md`: RFC and ADR types, template, index.
+- New `docs/playbooks/README.md`: index of the 6 role playbooks, which are drafted but not yet added (waiting for review).
+- CONTRIBUTING.md aligned with the staging flow and branch names.
+- All links between docs updated. Older log entries keep the paths that were true at the time.
+
+**Tests**
+- Script check: every relative link in the markdown files resolves to an existing file (0 broken).
+
 ### 2026-12-08, Staging environment, Thoriq
 
 **Changes**

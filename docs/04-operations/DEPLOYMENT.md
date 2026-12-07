@@ -106,7 +106,7 @@ If the host does not allow this, add deny rules in `public_html/conf/icts/.htacc
 
 ## 5. Release, rollback, backup
 
-- Release: merge an approved PR into `main`. Tag releases `v2027.MM.DD-N` and add a line to `CHANGELOG.md`.
+- Release: merge an approved PR into `main`. Tag releases `v2027.MM.DD-N` and add a line to [CHANGELOG.md](../../CHANGELOG.md).
 - Rollback on Vercel: promote the previous deployment (instant rollback). On cPanel: redeploy the previous tag.
 - Backups: the site has no database. Git is the source of truth for code and content. Before the first cPanel deploy, take a full cPanel backup and store it outside the server.
 - Migrations: none today. If a database is added later, run migrations as a separate, reviewed step, never on boot.

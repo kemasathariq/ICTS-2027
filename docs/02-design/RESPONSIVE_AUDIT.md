@@ -8,7 +8,7 @@ Audit date: 2026-12-07. Code audited: `main` @ `4130c80` (ICTS 2023 views).
 2. Rendered all 5 pages with Playwright (Chromium) at 320, 375, 390, 430, 768, 1024, 1280 and 1440 px. Widths below 1024 were emulated as touch phones/tablets (`isMobile: true`), because that is how real phones treat a page without a viewport tag.
 3. Measured the layout viewport width, `scrollWidth` (horizontal overflow), header height, logo height and link font size on every page and width.
 
-Limits of this test: the Tailwind CDN is blocked in the audit environment, so CSS was compiled locally with Tailwind 3.4.19 and the same inline config. Fonts were not available (the site does not load them either). Thin outline boxes visible around nav items in the screenshots come from this audit setup, not from the live site. Measurements of size and overflow are not affected. Screenshots: `docs/assets/audit/`.
+Limits of this test: the Tailwind CDN is blocked in the audit environment, so CSS was compiled locally with Tailwind 3.4.19 and the same inline config. Fonts were not available (the site does not load them either). Thin outline boxes visible around nav items in the screenshots come from this audit setup, not from the live site. Measurements of size and overflow are not affected. Screenshots: `docs/02-design/assets/audit/`.
 
 ## Root cause of the mobile header problem
 
@@ -20,7 +20,7 @@ Limits of this test: the Tailwind CDN is blocked in the audit environment, so CS
 | 768 (tablet) | 980 px | 514 to 522 px | **50 to 51 %** |
 | 1024 and up | real width | 88 px | 10 % |
 
-Source: `docs/assets/audit/metrics-2026-12-07.json` (raw numbers for every page and width).
+Source: `docs/02-design/assets/audit/metrics-2026-12-07.json` (raw numbers for every page and width).
 
 ## Header and navigation problems
 
