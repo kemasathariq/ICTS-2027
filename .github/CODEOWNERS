@@ -1,6 +1,5 @@
 # Every change needs review from a code owner (enforced only if branch protection requires it).
-# TODO: add Ferel's GitHub username next to kemasathariq on each line once known.
-*                       @kemasathariq
-/docs/                  @kemasathariq
-/.github/               @kemasathariq
-/public_html/conf/icts/resources/views/  @kemasathariq
+*                       @kemasathariq @ibrahimferel
+/docs/                  @kemasathariq @ibrahimferel
+/.github/               @kemasathariq @ibrahimferel
+/public_html/conf/icts/resources/views/  @kemasathariq @ibrahimferel
