@@ -2,7 +2,7 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
-### 2026-12-07, CI follow-up on PR #1, Claude for Thoriq
+### 2026-12-07, CI follow-up on PR #1, Thoriq
 
 **Changes**
 - `ci.yml`: Pint and composer audit jobs now always finish green and report findings as a warning annotation plus job summary, instead of showing a red X. Reason: on the first CI run (head `4912721`) both jobs showed as failed even though they were meant to be non-blocking, which made the PR look broken.
@@ -14,7 +14,7 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 **Issues found**
 - An existing Vercel project `icts-2026-preview` is connected to this repo. It built PR #1 as "Ready", but the deployment returns `404 NOT_FOUND` at `/`, because no PHP runtime or root directory is configured. It needs the setup in `DEPLOYMENT.md` before it serves the site.
 
-### 2026-12-07, Phase 0 to 3 (initialization), Claude for Thoriq
+### 2026-12-07, Phase 0 to 3 (initialization), Thoriq
 
 **Changes**
 - Added documentation set: `docs/PROJECT_OVERVIEW.md`, `ARCHITECTURE.md`, `CONTENT_INVENTORY.md`, `RESPONSIVE_AUDIT.md`, `DESIGN_SYSTEM.md`, `DEPLOYMENT.md`, `GITHUB_SETUP.md`, `CHAIR_REVIEW_PACKAGE.md`, this log.
