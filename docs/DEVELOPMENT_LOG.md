@@ -55,3 +55,15 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 - Full committee data (pending, see `CONTENT_INVENTORY.md`).
 - Team decision on Vercel account, repository rename, branch protection.
 - Commit and push of this documentation, after the team approves.
+
+## 2026-12-07: Collaboration tooling
+
+**Changes**
+- Created labels (area, blocked, owner, phase, needs-chair-approval) and issues #6 to #16 for every open task, assigned to Thoriq. Ferel's issues get the `owner/ferel` label and assignee once the GitHub username is known (#9).
+- Added `docs/TEAM_WORKFLOW.md` (how board, issues, PRs and this log fit together) and linked it from `README.md` and `docs/GITHUB_SETUP.md`.
+
+**Decisions**
+- None needed from the Chair.
+
+**Outstanding**
+- The Projects board must be created in the GitHub web UI by the repository owner. Steps are in `docs/TEAM_WORKFLOW.md`, because Projects needs the GraphQL API, which was not available to the automated session.

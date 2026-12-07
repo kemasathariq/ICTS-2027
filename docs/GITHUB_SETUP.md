@@ -38,11 +38,11 @@ Docs: [About rulesets](https://docs.github.com/en/repositories/configuring-branc
 
 ## 4. Labels
 
-`bug`, `content`, `task`, `ui`, `responsive`, `accessibility`, `infrastructure`, `ci`, `dependencies`, `docs`, `needs-chair-approval`, `blocked`, `triage`.
+See `docs/TEAM_WORKFLOW.md` for the label set in use (area, blocked, owner, phase).
 
 ## 5. Project board (optional)
 
-GitHub Projects board with columns: Backlog, Ready, In progress, In review, Needs Chair approval, Done. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
+GitHub Projects board with columns: Backlog, Ready, In progress, In review, Blocked, Done. Steps are in `docs/TEAM_WORKFLOW.md`. Chair approval is tracked with the `needs-chair-approval` and `blocked/chair` labels. One field "Owner" (Thoriq / Ferel) and one field "Phase" (0 to 5).
 
 ## 6. Vercel connection
 
