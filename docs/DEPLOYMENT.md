@@ -1,6 +1,6 @@
 # Deployment and Operations
 
-Last updated: 2026-12-07. Status: plan only. **No deployment has been made.**
+Last updated: 2026-12-07. Status: Vercel preview configured (Option A). cPanel not yet deployed.
 
 ## 1. Current situation
 
@@ -23,7 +23,7 @@ Vercel has no built-in PHP runtime. There are two documented routes:
 
 **Recommendation:** use Option A with `vercel-php@0.6.2` for the interim site, because it runs the current code without a framework upgrade. Laravel 9 officially supports PHP 8.0 to 8.2, so 8.2 is inside its range. Move to Option B (or keep A with a newer runtime) after the Laravel 13 upgrade is approved.
 
-### Proposed Option A configuration (draft, not yet tested on Vercel)
+### Option A configuration (in the repo since the 2027 content update)
 
 Vercel project **Root Directory**: `public_html/conf/icts`.
 
