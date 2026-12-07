@@ -14,7 +14,9 @@ These are settings for the repository owner to apply in the GitHub web UI. They 
 | `.github/CODEOWNERS` | Review ownership (Thoriq and Ferel, `@ibrahimferel`) |
 | [CONTRIBUTING.md](../../CONTRIBUTING.md), [SECURITY.md](../../SECURITY.md), [CHANGELOG.md](../../CHANGELOG.md) | Team rules |
 
-## 2. Branch protection for `main` (recommended)
+## 2. Branch protection for `main` and `staging` (recommended)
+
+> Plan limit (checked 2026-12-08): GitHub returned "Upgrade to GitHub Pro or make this repository public to enable this feature" for rulesets and branch protection on this private repository. Until the plan changes, the rules below are team agreements, enforced by review, not by GitHub.
 
 Settings, Rules, Rulesets, New branch ruleset, target `main`:
 

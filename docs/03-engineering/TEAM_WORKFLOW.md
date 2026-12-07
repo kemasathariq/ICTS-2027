@@ -66,7 +66,7 @@ Both links are public (Vercel Authentication is off). Never put unconfirmed conf
 Creating a Projects board needs the GitHub GraphQL API, which automated sessions here cannot use, so the board is created by hand:
 
 1. Profile or repo, Projects, New project, template Board. Name it "ICTS 2027 Website".
-   Branch rules (Settings, Rules, Rulesets, New branch ruleset) for `main` and `staging`: require a pull request with 1 approval, require status checks, block force pushes and deletion.
+   Branch rules for `main` and `staging` (require a PR with 1 approval, block force pushes) need GitHub Pro or a public repository. On the current plan they are a team agreement; see [GITHUB_SETUP.md](GITHUB_SETUP.md#2-branch-protection-for-main-and-staging-recommended).
 2. Rename the Status options to: Backlog, Ready, In progress, In review, Blocked, Done.
 3. Add the fields Owner (Thoriq, Ferel) and Phase (1 to 3), optional.
 4. In the project, Workflows, turn on "Auto-add to project" for this repository, and "Item closed" to set Done.
