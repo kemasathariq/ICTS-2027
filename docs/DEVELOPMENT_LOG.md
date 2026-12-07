@@ -2,6 +2,18 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-07, CI follow-up on PR #1, Claude for Thoriq
+
+**Changes**
+- `ci.yml`: Pint and composer audit jobs now always finish green and report findings as a warning annotation plus job summary, instead of showing a red X. Reason: on the first CI run (head `4912721`) both jobs showed as failed even though they were meant to be non-blocking, which made the PR look broken.
+
+**Tests**
+- First CI run on GitHub: Repository hygiene, Tests (PHP 8.0) and Tests (PHP 8.2) passed. Pint and Dependency audit failed as expected (known baselines).
+- Report-only shell logic run locally: both steps exit 0 and print the warning (audit: 86 advisories, 16 packages).
+
+**Issues found**
+- An existing Vercel project `icts-2026-preview` is connected to this repo. It built PR #1 as "Ready", but the deployment returns `404 NOT_FOUND` at `/`, because no PHP runtime or root directory is configured. It needs the setup in `DEPLOYMENT.md` before it serves the site.
+
 ### 2026-12-07, Phase 0 to 3 (initialization), Claude for Thoriq
 
 **Changes**

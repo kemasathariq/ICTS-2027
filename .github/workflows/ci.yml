@@ -81,7 +81,7 @@ jobs:
     name: Code style (Laravel Pint)
     runs-on: ubuntu-latest
     # Non-blocking until the existing baseline is fixed (4 files fail as of 2026-12-07).
-    continue-on-error: true
+    # The job stays green and reports problems as a warning annotation plus job summary.
     steps:
       - uses: actions/checkout@v5
       - uses: shivammathur/setup-php@v2
@@ -89,18 +89,34 @@ jobs:
           php-version: '8.2'
           coverage: none
       - run: composer install --no-interaction --no-progress --prefer-dist
-      - run: php vendor/bin/pint --test
+      - name: Pint (report only)
+        run: |
+          if php vendor/bin/pint --test > pint.txt 2>&1; then
+            echo "Pint: no style issues." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::Laravel Pint found style issues (non-blocking). See job summary."
+            { echo '### Pint style issues (non-blocking)'; echo '```'; cat pint.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          cat pint.txt
 
   dependency-audit:
     name: Dependency audit
     runs-on: ubuntu-latest
     # Non-blocking for now: the Laravel 9 lock file has 86 known advisories (2026-12-07).
-    # Make blocking after the framework upgrade.
-    continue-on-error: true
+    # Make blocking after the framework upgrade by removing the report-only wrapper.
     steps:
       - uses: actions/checkout@v5
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
           coverage: none
-      - run: composer audit --locked --no-interaction
+      - name: Composer audit (report only)
+        run: |
+          if composer audit --locked --no-interaction > audit.txt 2>&1; then
+            echo "composer audit: no advisories." >> "$GITHUB_STEP_SUMMARY"
+          else
+            count=$(grep -o 'Found [0-9]* security vulnerability advisor[a-z]* affecting [0-9]* packages' audit.txt || true)
+            echo "::warning::composer audit reported advisories (non-blocking). ${count}"
+            { echo '### composer audit (non-blocking)'; echo "${count}"; echo '```'; cat audit.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          cat audit.txt
