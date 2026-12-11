@@ -237,9 +237,10 @@
             <div class="text-base mx-0 text-left lg:text-left lg:text-xl lg:-mx-4">
                 
                 <ol class="flex flex-col space-y-2 list-decimal ml-6 my-6">
-                    <li>Ary Mazharuddin Shiddiqi, Ph.D. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
-                    <li>Hudan Studiawan, Ph.D. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
-                    <li>Bagus Jati Santoso, Ph.D. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Ilham Gurat Adillion, S.Kom, M.Eng (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Dr. Adhatus Solichah Ahmadiyah, S.Kom, M.Sc. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Prof. Ary Mazharuddin Shiddiqi, Ph.D. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Ratih Nur Esti Anggraini, Ph.D. (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
                 </ol>
                 <img
                     class="hidden fixed lg:block lg:absolute lg:right-0 xl:right-0"
