@@ -97,7 +97,7 @@
                         <img class="h-48 w-48 mx-auto lg:h-44 lg:w-44 rounded-full object-cover ring-8 ring-secondary" src="./assets/img/committee/general-chair-kelly-rossa-sungkono.jpg" alt="Portrait of Dr. Kelly Rossa Sungkono" width="600" height="600" loading="lazy" />
                         <br />
                         <p class="font-bold lg:text-xl">
-                            Dr. Kelly Rossa Sungkono, S.Kom., M.Kom.
+                            Dr. Kelly Rossa Sungkono
                         </p>
                         <p class="lg:text-xl">
                             as <span class="font-bold">GENERAL CHAIR</span>
@@ -260,7 +260,7 @@
             <br></br>
             <div>
                 <p class="visible item-center lg:block lg:text-left text-center">
-                    <span class="font-bold">Dr. Kelly Rossa Sungkono, S.Kom., M.Kom. (General Chair)</span><br>
+                    <span class="font-bold">Dr. Kelly Rossa Sungkono (General Chair)</span><br>
                     Department of Informatics, Faculty of <br>
                     Information Technology, <br>
                     Institut Teknologi Sepuluh Nopember (ITS) <br>
