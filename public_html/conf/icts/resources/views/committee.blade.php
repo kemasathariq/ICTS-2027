@@ -171,7 +171,7 @@
                     <li>Dr. Ravi Subban (Pondicherry University, India)</li>
                     <li>Dr. Nanik Suciati (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
                     <li>Prof. Heru Suhartanto (Universitas Indonesia, Indonesia)</li>
-                    <li>Dr. Erma Suryani ((Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Dr. Erma Suryani (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
                     <li>Dr. Hengky Susanto (Hong Kong University of Science and Technology, Hong Kong)</li>
                     <li>Prof. Handayani Tjandrasa (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
                     <li>Prof. Tsuyoshi Usagawa (Kumamoto University, Japan)</li>
@@ -181,7 +181,38 @@
                     <li>Dr. Arif Muntasa (Trunojoyo University, Indonesia)</li>
                     <li>Prof. Paul Strooper (University of Queensland, Australia)</li>
                     <li>Dr. Eng. Vecky C. Poekoel (Sam Ratulangi University, Indonesia)</li>
-                    <li>Dr. Indah Agustien S. (Trunojoyo University, Indonesia)</li>
+                    <li>Mr. Pratik Thantharate (SUNY Binghamton, USA)</li>
+                    <li>Prof. Diana Purwitasari (Institut Teknologi Sepuluh Nopember, Indonesia)</li>
+                    <li>Dr. Arda Surya Editya (Universitas Nahdlatul Ulama Sidoarjo, Indonesia)</li>
+                    <li>Dr. Bagus Setya Rintyarna (Universitas Muhammadiyah Jember, Indonesia)</li>
+                    <li>Dr. Bayu Adhi Nugroho (UIN Sunan Ampel Surabaya, Indonesia)</li>
+                    <li>Dr. Brian Rizqi Paradisiaca Darnoto (University of Jember, Indonesia)</li>
+                    <li>Dr. Dandy Pramana Hostiadi (Institut Teknologi dan Bisnis STIKOM Bali, Indonesia)</li>
+                    <li>Dr. Hanung Nindito Prasetyo (Telkom University, Indonesia)</li>
+                    <li>Dr. Ibnu Febry Kurniawan (Universitas Negeri Surabaya, Indonesia)</li>
+                    <li>Dr. Irwan Alnarus Kautsar (Universitas Muhammadiyah Sidoarjo, Indonesia)</li>
+                    <li>Dr. Lia Farokhah (Institut Teknologi Dan Bisnis ASIA Malang, Indonesia)</li>
+                    <li>Dr. Maryamah (Universitas Airlangga, Indonesia)</li>
+                    <li>Dr. Nur Nafiiyah (Universitas Islam Lamongan, Indonesia)</li>
+                    <li>Dr. Oviliani Yenty Yuliana (Petra Christian University, Indonesia)</li>
+                    <li>Dr. Yeni Anistyasari (Universitas Negeri Surabaya, Indonesia)</li>
+                    <li>Mr. Agus Muliantara (Udayana University, Indonesia)</li>
+                    <li>Mr. Akhmad Irsyad (Mulawarman University, Indonesia)</li>
+                    <li>Mr. Andhik Ampuh Yunanto (Politeknik Elektronika Negeri Surabaya, Indonesia)</li>
+                    <li>Mrs. Arna Fariza (Politeknik Elektronika Negeri Surabaya, Indonesia)</li>
+                    <li>Mr. Genrawan Hoendarto (Universitas Widya Dharma Pontianak, Indonesia)</li>
+                    <li>Mr. Hanny Haryanto (Universitas Dian Nuswantoro, Indonesia)</li>
+                    <li>Mr. Hendro (Universitas Widya Dharma Pontianak, Indonesia)</li>
+                    <li>Mrs. Ida Ayu Gde Suwiprabayanti Putra (Universitas Udayana, Indonesia)</li>
+                    <li>Mrs. Imamah (University of Trunojoyo Madura, Indonesia)</li>
+                    <li>Mr. Khalid (UIN Sunan Ampel Surabaya, Indonesia)</li>
+                    <li>Mrs. Kristina (Universitas Widya Dharma, Indonesia)</li>
+                    <li>Mr. Meida Cahyo Untoro (Institut Teknologi Sumatera, Indonesia)</li>
+                    <li>Mr. Mhd Arief Hasan (Universitas Lancang Kuning, Indonesia)</li>
+                    <li>Mr. Mohammad Muzayyin Amrulloh (Universitas Negeri Malang, Indonesia)</li>
+                    <li>Mr. Muhammad Ainul Yaqin (Universitas Islam Negeri Maulana Malik Ibrahim Malang, Indonesia)</li>
+                    <li>Mr. Riyadi Jimmy Iskandar (Universitas Widya Dharma Pontianak, Indonesia)</li>
+                    <li>Mr. Sigit Wasista (Politeknik Elektronika Negeri Surabaya, Indonesia)</li>
                 </ol>
             </div>
         </div>
