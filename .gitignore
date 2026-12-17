@@ -1,10 +1,23 @@
-# Root-level ignores. The Laravel app has its own .gitignore in public_html/conf/icts/.
+# OS and editor files
 .DS_Store
 Thumbs.db
-.vercel
-node_modules/
-*.log
-*.zip
-*.tar.gz
-*.sql
-backup*/
+.idea/
+.fleet/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated assets
+**/vendor/
+**/node_modules/
+**/public/build/
+**/public/hot
+**/.phpunit.result.cache
+
+# Laravel runtime secrets
+**/storage/*.key
+
+# Local Vercel state
+**/.vercel/

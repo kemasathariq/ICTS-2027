@@ -126,17 +126,3 @@ Newest entry first. Format in `CONTRIBUTING.md`.
 **Update, same day:** Ferel's GitHub username (`ibrahimferel`) received. Added to `.github/CODEOWNERS`. Still manual: invite Ferel as collaborator with Write access (`docs/GITHUB_SETUP.md` section 3), since a CODEOWNERS entry only works for users with write access.
 
 **Update, same day:** repository renamed to `ICTS-2027`. Updated the security advisory link in `.github/ISSUE_TEMPLATE/config.yml` and `docs/GITHUB_SETUP.md` section 7. The Vercel project is now named `icts-2027-preview`. Other naming fixes are on branch `chore/align-icts-2027-naming`.
-## 2026-12-07: RFC 0001 and interactive prototype
-
-**Done**
-- Added `docs/rfc/0001-website-modernization.md` (problem, 3 options, trade-offs, migration cost, rollback, decisions for the Chair).
-- Added `docs/prototype/` with a clickable HTML prototype, user flow, 7 design annotations, system design and frontend effort notes.
-
-**Tests performed and results**
-- Headless Chromium at 375, 768 and 1280 px: no horizontal overflow on the 4 prototype screens, header 64 px (375, 768) and 72 px (1280), menu opens and closes with Escape.
-- Not tested: real phones, screen readers, full contrast check.
-
-**Outstanding**
-- Chair decision on RFC 0001. No Figma file yet (see `docs/prototype/README.md`).
-- PHP version on the ICTS cPanel is unknown. It gates Option B.
-
