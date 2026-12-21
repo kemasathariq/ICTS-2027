@@ -181,35 +181,106 @@
                     </ol>
                 </div>
 
-                <p class="my-6 font-bold">
-                    List of our indexed papers by IEEEXplore
-                </p>
-                <ol class="flex flex-col space-y-2 list-disc ml-6 my-2">
-                    <li>
-                        <a href="https://ieeexplore.ieee.org/document/11369509" class="hover:underline" target="_blank" rel="noopener noreferrer">2025 International Conference on Information &amp; Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="https://ieeexplore.ieee.org/xpl/conhome/10330802/proceeding" class="hover:underline" target="_blank" rel="noopener noreferrer">2023 International Conference on Information &amp; Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="https://ieeexplore.ieee.org/xpl/conhome/9607426/proceeding" class="hover:underline" target="_blank">2021 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8843554" class="hover:underline" target="_blank">2019 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8259051" class="hover:underline" target="_blank">2017 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7899014" class="hover:underline" target="_blank">2016 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7368257" class="hover:underline" target="_blank">2015 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                    <li>
-                        <a href="http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6996713" class="hover:underline" target="_blank">2014 International Conference on Information & Communication Technology and Systems (ICTS)</a>
-                    </li>
-                </ol>
+                @php
+                    $previousConferences = [
+                        [
+                            'year' => 2025,
+                            'dates' => '12–13 November 2025',
+                            'location' => 'Prama Sanur Beach Bali, Indonesia',
+                            'format' => 'Hybrid',
+                            'details' => 'https://elib.its.ac.id/conf/icts/public/program-schedule',
+                            'ieee' => 'https://ieeexplore.ieee.org/document/11369509',
+                        ],
+                        [
+                            'year' => 2023,
+                            'dates' => '4–5 October 2023',
+                            'location' => 'Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia',
+                            'format' => 'Hybrid',
+                            'details' => 'https://www.its.ac.id/informatika/icts-2023-angkat-isu-keamanan-siber/',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/conhome/10330802/proceeding',
+                        ],
+                        [
+                            'year' => 2021,
+                            'dates' => '20–21 October 2021',
+                            'location' => 'Surabaya, Indonesia',
+                            'format' => 'Online conference',
+                            'details' => 'https://www.its.ac.id/informatika/icts-2021-the-13th-international-conference-on-information-comunication-technology-and-system-2/',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/conhome/9607426/proceeding',
+                        ],
+                        [
+                            'year' => 2019,
+                            'dates' => '18 July 2019',
+                            'location' => 'Surabaya, Indonesia',
+                            'details' => 'https://www.its.ac.id/agenda/icts-2019-the-12th-international-conference-on-information-communication-technology-and-system-2/',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8843554',
+                        ],
+                        [
+                            'year' => 2017,
+                            'dates' => '31 October 2017',
+                            'location' => 'Surabaya, Indonesia',
+                            'details' => 'https://www.proceedings.com/content/038/038029webtoc.pdf#page=1',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8259051',
+                        ],
+                        [
+                            'year' => 2016,
+                            'dates' => '12 October 2016',
+                            'location' => 'Surabaya, Indonesia',
+                            'details' => 'https://repository.dinamika.ac.id/id/eprint/5605/1/1.%20Dokumen%20ICTS2016.pdf#page=2',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7899014',
+                        ],
+                        [
+                            'year' => 2015,
+                            'dates' => '16 September 2015',
+                            'location' => 'Surabaya, Indonesia',
+                            'details' => 'https://www.proceedings.com/29116.html',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7368257',
+                        ],
+                        [
+                            'year' => 2014,
+                            'dates' => '24 September 2014',
+                            'location' => 'Surabaya, Indonesia',
+                            'details' => 'https://www.proceedings.com/content/024/024930webtoc.pdf#page=1',
+                            'ieee' => 'https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6996713',
+                        ],
+                    ];
+                @endphp
+
+                <section class="relative my-10 overflow-hidden rounded-2xl border-t-4 border-secondary bg-violet-50 text-primary" aria-labelledby="previous-conferences">
+                    <div class="flex items-center gap-4 bg-gradient-to-b from-secondary/20 to-transparent px-5 py-6 sm:px-8 lg:gap-6 lg:py-8">
+                        <span class="h-px flex-1 bg-primary/20" aria-hidden="true"></span>
+                        <h2 id="previous-conferences" class="text-center font-space text-2xl font-bold tracking-tight sm:text-3xl">
+                            Previous <span class="rounded bg-secondary px-1.5">Conferences</span>
+                        </h2>
+                        <span class="h-px flex-1 bg-primary/20" aria-hidden="true"></span>
+                    </div>
+                    <div class="hidden gap-5 border-y border-primary/20 bg-white/60 px-8 py-3 text-xs font-semibold uppercase tracking-wider lg:grid lg:grid-cols-[1fr_1.2fr_1.8fr_9rem]" aria-hidden="true">
+                        <span>Conference</span>
+                        <span>Date</span>
+                        <span>Location</span>
+                        <span>Publication</span>
+                    </div>
+                    <ul class="divide-y divide-primary/20 px-5 text-sm sm:px-8 sm:text-base" role="list">
+                        @foreach ($previousConferences as $conference)
+                            <li class="grid items-start gap-3 py-5 sm:py-6 lg:grid-cols-[1fr_1.2fr_1.8fr_9rem] lg:gap-5">
+                                <a href="{{ $conference['details'] }}" class="w-fit font-space text-lg font-bold underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" target="_blank" rel="noopener noreferrer">
+                                    ICTS {{ $conference['year'] }} <span aria-hidden="true">↗</span>
+                                </a>
+                                <p class="text-slate-700"><span class="sr-only">Date: </span>{{ $conference['dates'] }}</p>
+                                <p class="text-slate-700">
+                                    <span class="sr-only">Location: </span>{{ $conference['location'] }}
+                                    @isset($conference['format'])
+                                        <span class="mt-2 block w-fit rounded-full bg-secondary/40 px-2.5 py-0.5 text-xs font-semibold text-primary">{{ $conference['format'] }}</span>
+                                    @endisset
+                                </p>
+                                <a href="{{ $conference['ieee'] }}" class="group inline-flex w-fit items-center gap-2 whitespace-nowrap rounded font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" target="_blank" rel="noopener noreferrer">
+                                    <span class="underline decoration-primary/40 underline-offset-4 group-hover:decoration-primary">IEEE Xplore</span>
+                                    <span class="sr-only"> for ICTS {{ $conference['year'] }}</span>
+                                    <span class="grid h-6 w-6 place-items-center rounded-md bg-secondary/60 leading-none group-hover:bg-secondary" aria-hidden="true">↗</span>
+                                </a>
+                            </li>
+                        @endforeach
+                    </ul>
+                </section>
 
                 <p class="my-6 font-bold">
                     Scopus Indexing
