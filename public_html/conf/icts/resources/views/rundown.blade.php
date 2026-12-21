@@ -93,7 +93,7 @@
             </div>
             <div class="text-base mx-0 text-left lg:text-left lg:text-xl lg:-mx-4">
                 <p class="my-6">
-                    ICTS 2027 will take place on <span class="font-bold">29&ndash;30 September 2027</span> in Lombok, Indonesia.
+                    ICTS 2027 will take place on <span class="font-bold">29&ndash;30 September 2027</span> in Lombok, Indonesia, in hybrid mode (in-person and online).
                 </p>
                 <p class="my-6">
                     The detailed program schedule, including keynote and parallel sessions, will be published here once it is confirmed.

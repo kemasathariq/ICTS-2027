@@ -5,12 +5,14 @@ Last updated: 2026-12-07.
 ## Event (confirmed facts only)
 
 - International Conference on Information and Communication Technology and Systems (ICTS) 2027
-- 29 to 30 September 2027, Lombok, Indonesia
+- 29 to 30 September 2027, Lombok, Indonesia; hybrid (in-person and online)
+- Paper submission deadline: 05 June 2027
+- Notification of acceptance: 05 July 2027
 - Slogan: "Empowering the Future through Intelligent and Connected Technologies"
 - General Chair: Dr. Kelly Rossa Sungkono
 - Technical Program Committee: Nurul Fajrin Ariyani, S.Kom., M.Sc.
 - Student Committee: Ibrahim Ferel (ITS, Indonesia), Kemas Muhammad Athariq (ITS, Indonesia)
-- Fees, important dates and full committee: **pending**. See `CONTENT_INVENTORY.md`.
+- Fees, remaining important dates and full committee: **pending**. See `CONTENT_INVENTORY.md`.
 
 ## Objective
 

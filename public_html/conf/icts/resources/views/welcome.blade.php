@@ -66,7 +66,7 @@
                         and Systems (ICTS) 2027
                     </p>
                     <p class="font-medium text-xl sm:text-2xl lg:text-xl">
-                        29&ndash;30 September 2027 &middot; Lombok, Indonesia
+                        29&ndash;30 September 2027 &middot; Lombok, Indonesia &middot; Hybrid (in-person and online)
                     </p>
                     <p class="italic text-xl sm:text-2xl lg:text-xl">
                         &ldquo;Empowering the Future through Intelligent and Connected Technologies&rdquo;
@@ -99,7 +99,7 @@
             </div>
             <div class="text-base mx-0 text-left lg:text-left lg:text-xl lg:-mx-4">
                 <p class="my-6">
-                    <span class="lg:font-bold">The International Conference on Information and Communication Technology and Systems (ICTS) 2027</span> will be held on 29&ndash;30 September 2027 in Lombok, Indonesia, under the theme &ldquo;Empowering the Future through Intelligent and Connected Technologies&rdquo;. ICTS is an international forum for computer science, information and communication technology communities to discuss and exchange information and knowledge in their areas of interest. It aims to promote activities in research, development, and application of computer science, information and communication technology. ICTS has been organized by the Department of Informatics, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia. Previous editions were technically co-sponsored by IEEE, with proceedings published in IEEE Xplore and indexed in Scopus.
+                    <span class="lg:font-bold">The International Conference on Information and Communication Technology and Systems (ICTS) 2027</span> will be held on 29&ndash;30 September 2027 in Lombok, Indonesia, in hybrid mode (in-person and online), under the theme &ldquo;Empowering the Future through Intelligent and Connected Technologies&rdquo;. ICTS is an international forum for computer science, information and communication technology communities to discuss and exchange information and knowledge in their areas of interest. It aims to promote activities in research, development, and application of computer science, information and communication technology. ICTS has been organized by the Department of Informatics, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia. Previous editions were technically co-sponsored by IEEE, with proceedings published in IEEE Xplore and indexed in Scopus.
                 </p>
             </div>
 
@@ -129,12 +129,12 @@
             </div>
             <div class="mx-0 text-base lg:text-xl lg:-mx-4">
                 <ul class="my-8 space-y-3">
-                    <li><span class="font-bold">Paper submission deadline:</span> To be announced</li>
-                    <li><span class="font-bold">Notification of acceptance:</span> To be announced</li>
+                    <li><span class="font-bold">Paper submission deadline:</span> 05 June 2027</li>
+                    <li><span class="font-bold">Notification of acceptance:</span> 05 July 2027</li>
                     <li><span class="font-bold">Camera-ready submission:</span> To be announced</li>
-                    <li><span class="font-bold">Conference:</span> <span class="text-secondary font-bold">29&ndash;30 September 2027</span>, Lombok, Indonesia</li>
+                    <li><span class="font-bold">Conference:</span> <span class="text-secondary font-bold">29&ndash;30 September 2027</span>, Lombok, Indonesia &middot; Hybrid (in-person and online)</li>
                 </ul>
-                <p class="my-5 italic">Important dates will be published here once confirmed by the organizing committee.</p>
+                <p class="my-5 italic">The camera-ready submission date will be announced.</p>
                 <p class="my-5">
                     The conference scope, but not limited to, is as follows:
                 </p>

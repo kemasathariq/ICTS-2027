@@ -32,6 +32,9 @@ Key finding: production (S3) is newer than the repository (S1). The 2025 code an
 | Name | International Conference on Information and Communication Technology and Systems (ICTS) 2027 | Brief | Chair: confirm edition number (see note 1) |
 | Dates | 29 to 30 September 2027 | Brief | No |
 | Location | Lombok, Indonesia | Brief | Chair: venue name and co-host, if any |
+| Submission deadline | 05 June 2027 | User-provided update | No |
+| Notification of acceptance | 05 July 2027 | User-provided update | No |
+| Conference format | Hybrid (in-person and online) | User-provided update | No |
 | Slogan | "Empowering the Future through Intelligent and Connected Technologies" | Brief | No |
 | General Chair | Dr. Kelly Rossa Sungkono | Brief, photo S7 | Chair: affiliation line and photo use |
 | Technical Program Committee | Nurul Fajrin Ariyani, S.Kom., M.Sc. | Brief, photo S7 | Chair: affiliation line and photo use |
@@ -44,7 +47,7 @@ Note 1: S3 and S4 call 2025 the 15th edition. The 2027 edition number is **not c
 | Content | Status | Owner to supply |
 |---|---|---|
 | Registration fees (all categories) | Pending, not confirmed | General Chair |
-| Important dates (submission, notification, camera ready, registration) | Pending, not confirmed | General Chair / TPC |
+| Camera-ready and registration dates | Pending, not confirmed | General Chair / TPC |
 | **Full committee list** (organizing, scientific/TPC members, publication, steering) | **Pending. Data not yet received.** Only Chair, TPC and two student committee members are known. Committee page must keep the legacy lists hidden and show the known names plus a "Full committee to be announced" note | General Chair, via Thoriq |
 | Committee affiliations and photos (other than the two uploaded) | Pending | General Chair |
 | Keynote speakers | Pending | General Chair |
@@ -53,7 +56,6 @@ Note 1: S3 and S4 call 2025 the 15th edition. The 2027 edition number is **not c
 | IEEE technical co-sponsorship for 2027 | Pending. Past editions were IEEE TCS; 2027 status unknown | General Chair |
 | EDAS conference page URL for 2027 | Pending | TPC |
 | IEEE PDF eXpress conference ID for 2027 | Pending (2025 used 67612X per S3) | TPC |
-| Offline / online (hybrid) format | Pending | General Chair |
 | Contact email | Pending. Legacy is icts.if@its.ac.id | General Chair |
 | Official ICTS 2027 logo and brand colors | Pending | General Chair / design team |
 | Sponsors and partners | Pending | External Relations |
