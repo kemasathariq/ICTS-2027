@@ -196,10 +196,35 @@
                     Keynote <span class="text-secondary text-4xl lg:text-7xl">SPEAKERS</span>
                 </p>
             </div>
-            <div class="text-base mx-0 lg:text-xl lg:-mx-4">
-                <p class="my-6">
-                    Keynote speakers for ICTS 2027 will be announced soon.
-                </p>
+            <div class="text-base mx-0 text-left lg:text-left lg:text-xl lg:-mx-4">
+                <div class="my-8 space-y-8 lg:space-x-20 lg:space-y-0 lg:ml-6 lg:my-8 lg:flex lg:flex-row items-end">
+                    <div class="text-center font-space text-base lg:text-4xl">
+                        <img class="h-48 w-48 mx-auto lg:h-44 lg:w-44 rounded-full object-cover ring-8 ring-secondary" src="./assets/img/keynote_speaker/riyanarto-sarno.jpg" alt="Portrait of Prof. Riyanarto Sarno" width="600" height="600" loading="lazy" />
+                        <br />
+                        <p class="font-bold lg:text-xl">
+                            Prof. Riyanarto Sarno
+                        </p>
+                        <p class="lg:text-xl">
+                            Institut Teknologi Sepuluh Nopember, Indonesia
+                        </p>
+                        <p class="lg:text-xl">
+                            as <span class="font-bold">KEYNOTE SPEAKER</span>
+                        </p>
+                    </div>
+                    <div class="text-center font-space text-base lg:text-4xl">
+                        <img class="h-48 w-48 mx-auto lg:h-44 lg:w-44 rounded-full object-cover ring-8 ring-secondary" src="./assets/img/keynote_speaker/sri-devi-ravana.jpg" alt="Portrait of Prof. Sri Devi Ravana" width="600" height="600" loading="lazy" />
+                        <br />
+                        <p class="font-bold lg:text-xl">
+                            Prof. Sri Devi Ravana
+                        </p>
+                        <p class="lg:text-xl">
+                            Universiti Malaya, Malaysia
+                        </p>
+                        <p class="lg:text-xl">
+                            as <span class="font-bold">KEYNOTE SPEAKER</span>
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -222,7 +247,7 @@
             </div>
             <div class="mx-0 text-base lg:text-xl lg:-mx-4">
                 <p class="my-6">
-                    <span class="font-bold">ICTS 2027 will be held in Lombok, Indonesia.</span> The venue and attendance format will be announced soon.
+                    <span class="font-bold">ICTS 2027 will be held in Lombok, Indonesia.</span> The venue will be announced soon.
                 </p>
             </div>
 

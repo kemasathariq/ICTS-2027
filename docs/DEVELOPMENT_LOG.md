@@ -2,6 +2,23 @@
 
 Newest entry first. Format in `CONTRIBUTING.md`.
 
+### 2026-12-22, Keynote speakers on the home page, Thoriq
+
+**Changes**
+- Home page "Keynote Speakers" now shows two portrait cards, built with the same markup and classes as the General Committee cards: Prof. Riyanarto Sarno (Institut Teknologi Sepuluh Nopember, Indonesia) and Prof. Sri Devi Ravana (Universiti Malaya, Malaysia). Each card adds an affiliation line.
+- Photos cropped to 600x600 JPG (`public/assets/img/keynote_speaker/riyanarto-sarno.jpg`, `sri-devi-ravana.jpg`). The originals (one is 10.9 MB) are not meant to be served.
+- Wording: venue paragraph no longer says the attendance format is pending (it is hybrid); registration page says "in-person or online".
+- Confirmed unchanged: submission deadline 05 June 2027, notification 05 July 2027, conference 29 to 30 September 2027, Lombok, hybrid.
+
+**Tests**
+- Added `test_home_page_lists_confirmed_keynote_speakers`. Run in Docker (php:8.0-cli): 21 tests, 1 failure.
+- Existing failure, not from this change: `test_page_has_no_outdated_2023_content` on `/guidelines`, because the previous-conferences archive (commit 15aa5d7) lists ICTS 2023.
+- Rendered the home page at 1440 px and 390 px: cards align like the committee page, no overflow.
+
+**Outstanding**
+- Decide how the "no 2023" test should treat the archive on `/guidelines`.
+- Keynote talk titles and bios, if wanted.
+
 ### 2026-12-08, Align names to ICTS 2027, Thoriq
 
 **Changes**

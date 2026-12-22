@@ -160,7 +160,7 @@
                     </div>
 
                     <li>
-                    The questionnaire will inquire about your attendance preference for ICTS 2027, whether it's online or offline.
+                    The questionnaire will inquire about your attendance preference for ICTS 2027, whether it's in-person or online.
                     </li>
                     <div class="flex flex-row space-x-10 hover:scale-105 transition-all duration-300">
                         <img

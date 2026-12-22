@@ -60,6 +60,19 @@ class PublicPagesTest extends TestCase
         $response->assertSee('assets/img/committee/tpc-nurul-fajrin-ariyani.jpg', false);
     }
 
+    public function test_home_page_lists_confirmed_keynote_speakers(): void
+    {
+        $response = $this->get('/');
+
+        $response->assertSee('Prof. Riyanarto Sarno', false);
+        $response->assertSee('Institut Teknologi Sepuluh Nopember, Indonesia', false);
+        $response->assertSee('Prof. Sri Devi Ravana', false);
+        $response->assertSee('Universiti Malaya, Malaysia', false);
+        $response->assertSee('assets/img/keynote_speaker/riyanarto-sarno.jpg', false);
+        $response->assertSee('assets/img/keynote_speaker/sri-devi-ravana.jpg', false);
+        $response->assertDontSee('Keynote speakers for ICTS 2027 will be announced soon.', false);
+    }
+
     public function test_unconfirmed_fees_are_not_published(): void
     {
         $response = $this->get('/guidelines');
